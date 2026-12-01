@@ -8016,8 +8016,8 @@
     "area": 96.72,
     "pricePerSqm": 2264.27,
     "deposit": 21900,
-    "latitude": 48.202595,
-    "longitude": 16.3550757,
+    "latitude": 48.2026283,
+    "longitude": 16.3551892,
     "geocodeSource": "official",
     "ownershipType": "Mehrparteienhaus in 1070 Wien, Siebensterngasse 16A;\nBj. 1870, weitgehend historisch erhalten; Keller, EG, 1. – 4. Stock, DG nachträglich ausgebaut; Haus in durchschnittlichem Erhaltungszustand, Perso",
     "summary": "约 1870 年建老楼的 2 楼，1996–2000 年加建阁楼，电梯停半层，楼况中等。W 7 面积 96.72㎡，两室一小间、厨房内设洗浴、WC、临街阳台，可对流通风，燃气壁挂炉，状况中等，部分使用痕迹重，大致符合图纸，地下储藏不明。自 1982 年无限期出租，现租客 2005 年经判决承接，主租金净 €215.69/月（€2.23/㎡）。收益法算得 €224,218，扣贷款余额 €5,038，估值约 €2,266/㎡。楼内 2023 年贷款 €67,000 修楼板，本套月摊 €55.36；维修基金仅 €2,878，可能修地窖拱顶。",
@@ -8037,12 +8037,12 @@
         "U2",
         "U3"
       ],
-      "meters": 460,
+      "meters": 450,
       "minutes": 6,
       "walk": true,
       "at": [
-        48.2026,
-        16.35508
+        48.20263,
+        16.35519
       ]
     },
     "summarizedAt": "2026-11-07T12:22:18.222Z",
@@ -8691,8 +8691,8 @@
     "area": 221.52,
     "pricePerSqm": 609.43,
     "deposit": 13500,
-    "latitude": 48.2105549,
-    "longitude": 16.3306764,
+    "latitude": 48.2106756,
+    "longitude": 16.3307587,
     "geocodeSource": "official",
     "ownershipType": "Lager mit Rohdachboden",
     "summary": "实为 23/845 份额：地下 Lager 11.18㎡（现作婴儿车和单车间）、未改建阁楼 258.19㎡及 3 个储物间；221.52㎡ 是规划面积。改建许可已于 2024-10-11 失效，需重新报建并加电梯。屋架部分受损。残值法（售价 €6,000/㎡、造价 €3,700/㎡）估值 €135,000（约 €523/㎡ 阁楼）。2021 年购入价 €237,000，合同含开工和完工期限。土地册有 §27 WEG 诉讼注记。",
@@ -8712,12 +8712,12 @@
       "lines": [
         "U6"
       ],
-      "meters": 810,
+      "meters": 800,
       "minutes": 11,
       "walk": true,
       "at": [
-        48.21055,
-        16.33068
+        48.21068,
+        16.33076
       ]
     },
     "summarizedAt": "2026-11-07T12:22:18.222Z",
@@ -9329,8 +9329,8 @@
     "area": 98.56,
     "pricePerSqm": 8979.3,
     "deposit": 88500,
-    "latitude": 48.2565432,
-    "longitude": 16.3404303,
+    "latitude": 48.2627708,
+    "longitude": 16.3317689,
     "geocodeSource": "official",
     "ownershipType": "ohne Zubehör",
     "summary": "ohne Zubehör",
@@ -9345,12 +9345,12 @@
       "lines": [
         "U4"
       ],
-      "meters": 2600,
-      "minutes": 35,
+      "meters": 3560,
+      "minutes": 47,
       "walk": true,
       "at": [
-        48.25654,
-        16.34043
+        48.26277,
+        16.33177
       ]
     },
     "firstSeenAt": "2026-11-10T08:19:50.811Z"
@@ -9369,8 +9369,8 @@
     "area": 241.49,
     "pricePerSqm": 8116.28,
     "deposit": 196000,
-    "latitude": 48.2565432,
-    "longitude": 16.3404303,
+    "latitude": 48.2627708,
+    "longitude": 16.3317689,
     "geocodeSource": "official",
     "ownershipType": "Wohnung Top 1.06 befindet sich im 2. und 3. OG bestehend aus:\nVorraum, 3 Zimmer, 3 Bad u WC, Schrankraum, Wirtschaftsraum, Wohnzimmer, Wohnküche, Terrassenflächen",
     "summary": "Wohnung Top 1.06 befindet sich im 2. und 3. OG bestehend aus:\nVorraum, 3 Zimmer, 3 Bad u WC, Schrankraum, Wirtschaftsraum, Wohnzimmer, Wohnküche, Terrassenflächen",
@@ -9385,12 +9385,12 @@
       "lines": [
         "U4"
       ],
-      "meters": 2600,
-      "minutes": 35,
+      "meters": 3560,
+      "minutes": 47,
       "walk": true,
       "at": [
-        48.25654,
-        16.34043
+        48.26277,
+        16.33177
       ]
     },
     "firstSeenAt": "2026-11-10T08:19:50.811Z"
@@ -9409,8 +9409,8 @@
     "area": 214.82,
     "pricePerSqm": 8053.25,
     "deposit": 173000,
-    "latitude": 48.2565432,
-    "longitude": 16.3404303,
+    "latitude": 48.2627708,
+    "longitude": 16.3317689,
     "geocodeSource": "official",
     "ownershipType": "Wohnung befindet sich im EG, bestehend aus Vorraum, 4 Zimmer, 3 Bäder, Saune, WC, Abstellraum, Galerie und Wohnküche, Terrasse und Garten",
     "summary": "Wohnung befindet sich im EG, bestehend aus Vorraum, 4 Zimmer, 3 Bäder, Saune, WC, Abstellraum, Galerie und Wohnküche, Terrasse und Garten",
@@ -9425,12 +9425,12 @@
       "lines": [
         "U4"
       ],
-      "meters": 2600,
-      "minutes": 35,
+      "meters": 3560,
+      "minutes": 47,
       "walk": true,
       "at": [
-        48.25654,
-        16.34043
+        48.26277,
+        16.33177
       ]
     },
     "firstSeenAt": "2026-11-10T08:19:50.811Z"
@@ -9529,8 +9529,8 @@
     "area": 0,
     "pricePerSqm": 0,
     "deposit": 3000,
-    "latitude": 48.2565432,
-    "longitude": 16.3404303,
+    "latitude": 48.2627708,
+    "longitude": 16.3317689,
     "geocodeSource": "official",
     "ownershipType": "",
     "summary": "",
@@ -9545,12 +9545,12 @@
       "lines": [
         "U4"
       ],
-      "meters": 2600,
-      "minutes": 35,
+      "meters": 3560,
+      "minutes": 47,
       "walk": true,
       "at": [
-        48.25654,
-        16.34043
+        48.26277,
+        16.33177
       ]
     },
     "firstSeenAt": "2026-11-10T08:19:50.811Z"
@@ -9569,8 +9569,8 @@
     "area": 0,
     "pricePerSqm": 0,
     "deposit": 3000,
-    "latitude": 48.2565432,
-    "longitude": 16.3404303,
+    "latitude": 48.2627708,
+    "longitude": 16.3317689,
     "geocodeSource": "official",
     "ownershipType": "",
     "summary": "",
@@ -9585,12 +9585,12 @@
       "lines": [
         "U4"
       ],
-      "meters": 2600,
-      "minutes": 35,
+      "meters": 3560,
+      "minutes": 47,
       "walk": true,
       "at": [
-        48.25654,
-        16.34043
+        48.26277,
+        16.33177
       ]
     },
     "firstSeenAt": "2026-11-10T08:19:50.811Z"
@@ -9609,8 +9609,8 @@
     "area": 0,
     "pricePerSqm": 0,
     "deposit": 3000,
-    "latitude": 48.2565432,
-    "longitude": 16.3404303,
+    "latitude": 48.2627708,
+    "longitude": 16.3317689,
     "geocodeSource": "official",
     "ownershipType": "",
     "summary": "",
@@ -9625,12 +9625,12 @@
       "lines": [
         "U4"
       ],
-      "meters": 2600,
-      "minutes": 35,
+      "meters": 3560,
+      "minutes": 47,
       "walk": true,
       "at": [
-        48.25654,
-        16.34043
+        48.26277,
+        16.33177
       ]
     },
     "firstSeenAt": "2026-11-10T08:19:50.811Z"
@@ -9649,8 +9649,8 @@
     "area": 0,
     "pricePerSqm": 0,
     "deposit": 3000,
-    "latitude": 48.2565432,
-    "longitude": 16.3404303,
+    "latitude": 48.2627708,
+    "longitude": 16.3317689,
     "geocodeSource": "official",
     "ownershipType": "",
     "summary": "",
@@ -9665,12 +9665,12 @@
       "lines": [
         "U4"
       ],
-      "meters": 2600,
-      "minutes": 35,
+      "meters": 3560,
+      "minutes": 47,
       "walk": true,
       "at": [
-        48.25654,
-        16.34043
+        48.26277,
+        16.33177
       ]
     },
     "firstSeenAt": "2026-11-10T08:19:50.811Z"
@@ -9689,8 +9689,8 @@
     "area": 0,
     "pricePerSqm": 0,
     "deposit": 3150,
-    "latitude": 48.2565432,
-    "longitude": 16.3404303,
+    "latitude": 48.2627708,
+    "longitude": 16.3317689,
     "geocodeSource": "official",
     "ownershipType": "",
     "summary": "",
@@ -9705,12 +9705,12 @@
       "lines": [
         "U4"
       ],
-      "meters": 2600,
-      "minutes": 35,
+      "meters": 3560,
+      "minutes": 47,
       "walk": true,
       "at": [
-        48.25654,
-        16.34043
+        48.26277,
+        16.33177
       ]
     },
     "firstSeenAt": "2026-11-10T08:19:50.811Z"
@@ -9729,8 +9729,8 @@
     "area": 0,
     "pricePerSqm": 0,
     "deposit": 3000,
-    "latitude": 48.2565432,
-    "longitude": 16.3404303,
+    "latitude": 48.2627708,
+    "longitude": 16.3317689,
     "geocodeSource": "official",
     "ownershipType": "",
     "summary": "",
@@ -9745,12 +9745,12 @@
       "lines": [
         "U4"
       ],
-      "meters": 2600,
-      "minutes": 35,
+      "meters": 3560,
+      "minutes": 47,
       "walk": true,
       "at": [
-        48.25654,
-        16.34043
+        48.26277,
+        16.33177
       ]
     },
     "firstSeenAt": "2026-11-10T08:19:50.811Z"
@@ -9769,8 +9769,8 @@
     "area": 0,
     "pricePerSqm": 0,
     "deposit": 3150,
-    "latitude": 48.2565432,
-    "longitude": 16.3404303,
+    "latitude": 48.2627708,
+    "longitude": 16.3317689,
     "geocodeSource": "official",
     "ownershipType": "",
     "summary": "",
@@ -9785,12 +9785,12 @@
       "lines": [
         "U4"
       ],
-      "meters": 2600,
-      "minutes": 35,
+      "meters": 3560,
+      "minutes": 47,
       "walk": true,
       "at": [
-        48.25654,
-        16.34043
+        48.26277,
+        16.33177
       ]
     },
     "firstSeenAt": "2026-11-10T08:19:50.811Z"
@@ -10560,5 +10560,45 @@
       ]
     },
     "firstSeenAt": "2026-11-27T09:39:50.755Z"
+  },
+  {
+    "id": "wien-c6c349d79ee0",
+    "caseNumber": "11 E 910/25i",
+    "auctionDate": "2027-01-29",
+    "address": "1170 Wien Hernalser Hauptstraße 149/Redtenbachergasse 81",
+    "district": "1170",
+    "title": "Gerichtliche Versteigerungen",
+    "category": "Wohnungseigentumsobjekt",
+    "propertyType": "店铺",
+    "estimatedValue": 250000,
+    "minimumBid": 125000,
+    "area": 121.81,
+    "pricePerSqm": 2052.38,
+    "deposit": 25000,
+    "latitude": 48.2220976,
+    "longitude": 16.3190961,
+    "geocodeSource": "official",
+    "ownershipType": "BLNr. 12, 121/2182 Anteile (verbunden mit Wohnungseigentum an Lokal 6+7, \nMagazin 6+7, Keller 6+7) \nan der Liegenschaft EZ 1937, Grundbuch 01402 Hernals, BG Hernals, mit der \nGrundstücksnummer .1498, ",
+    "summary": "BLNr. 12, 121/2182 Anteile (verbunden mit Wohnungseigentum an Lokal 6+7, \nMagazin 6+7, Keller 6+7) \nan der Liegenschaft EZ 1937, Grundbuch 01402 Hernals, BG Hernals, mit der \nGrundstücksnummer .1498, ",
+    "riskTags": [],
+    "detailUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/alldoc/c6c349d79ee066d4c1258ec00044772a!OpenDocument",
+    "pdfUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/6bfb000848913611c1258ec00044772c/$file/Gutachten%201170%20Wien%2C%20Hernalser%20Hauptstra%C3%9Fe%20149.pdf",
+    "shortReportUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/ffcc606f7137e5cac1258ec00044772b",
+    "tenancyStatus": "rented",
+    "tenancyText": "",
+    "firstSeenAt": "2026-12-01T17:19:48.294Z",
+    "nearestStation": {
+      "name": "Ottakring",
+      "lines": [
+        "U3"
+      ],
+      "meters": 1550,
+      "minutes": 21,
+      "walk": true,
+      "at": [
+        48.2221,
+        16.3191
+      ]
+    }
   }
 ]
