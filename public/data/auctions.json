@@ -7552,8 +7552,8 @@
     "area": 1666.72,
     "pricePerSqm": 490.18,
     "deposit": 81700,
-    "latitude": 48.1808207,
-    "longitude": 16.3298393,
+    "latitude": 48.1807949,
+    "longitude": 16.3298736,
     "geocodeSource": "official",
     "ownershipType": "Das Wohnungseigentumsobjekt verteilt sich auf das Erd- und 1. Obergeschoss eines in den Jahren um 1986-1990 errichteten Wohn- und Geschäftshauses, bestehend aus 2 Kellergeschossen, Erd-, 1. - 5. Ober-",
     "summary": "1 号楼梯 Geschäft 4，1986–1990 年建住商楼的底层和 1 楼商铺，户内楼梯和电梯，共 1,666.72㎡（卖场约 1,498㎡、辅助 169㎡），带院侧露台，状况中等至部分需翻修。现由服装零售租户经营，报告称依判决无限期出租，主租金 €7,500/月（€4.50/㎡），无指数调整；但另处称无有效租约。租户提出瑕疵、减租和赔偿主张。收益法资本化率 3%，算得 €1,816,879，扣翻修 €600/㎡（约 €100 万）。楼内计划修露台、外墙石板和电气；一段 20.32㎡ 走廊归属未明。",
@@ -7578,8 +7578,8 @@
       "minutes": 2,
       "walk": true,
       "at": [
-        48.18082,
-        16.32984
+        48.18079,
+        16.32987
       ]
     },
     "summarizedAt": "2026-11-07T12:22:18.222Z",
@@ -8286,8 +8286,8 @@
     "area": 2054,
     "pricePerSqm": 1937.68,
     "deposit": 398000,
-    "latitude": 48.2177687,
-    "longitude": 16.3066079,
+    "latitude": 48.2207251,
+    "longitude": 16.2933998,
     "geocodeSource": "official",
     "ownershipType": "Das Büro B1 Stiege IIf erstreckt sich über das Erdgeschoss sowie das 1. und 2. Obergeschoss. Im Kellergeschoss befinden sich insgesamt 20 Tiefgaragenstellplätze.\nDie Nutzfläche beträgt im Erdgeschoss ",
     "summary": "Das Büro B1 Stiege IIf erstreckt sich über das Erdgeschoss sowie das 1. und 2. Obergeschoss. Im Kellergeschoss befinden sich insgesamt 20 Tiefgaragenstellplätze.\nDie Nutzfläche beträgt im Erdgeschoss ",
@@ -8302,12 +8302,12 @@
       "lines": [
         "U3"
       ],
-      "meters": 1130,
-      "minutes": 15,
+      "meters": 2080,
+      "minutes": 28,
       "walk": true,
       "at": [
-        48.21777,
-        16.30661
+        48.22073,
+        16.2934
       ]
     },
     "firstSeenAt": "2026-10-29T07:01:16.473Z"
@@ -9798,7 +9798,7 @@
   {
     "id": "wien-f82c017b3f88",
     "caseNumber": "39 E 36/25p",
-    "auctionDate": "2026-12-21",
+    "auctionDate": "2027-01-15",
     "address": "1150 Wien Beingasse 27",
     "district": "1150",
     "title": "Gerichtliche Versteigerungen",
@@ -9969,8 +9969,8 @@
     "area": 110,
     "pricePerSqm": 2963.64,
     "deposit": 32600,
-    "latitude": 48.2404393,
-    "longitude": 16.3603904,
+    "latitude": 48.240426,
+    "longitude": 16.3604105,
     "geocodeSource": "official",
     "ownershipType": "BLNr. 87, 117/4251 Anteile - verbunden mit Wohnungseigentum an W 18 \nBLNr. 88, 68/4251 Anteile - verbunden mit Wohnungseigentum an W 17\nHinzuweisen ist, dass in der Natur die Wohnung W 18 (BLNr. 87) u",
     "summary": "BLNr. 87, 117/4251 Anteile - verbunden mit Wohnungseigentum an W 18 \nBLNr. 88, 68/4251 Anteile - verbunden mit Wohnungseigentum an W 17\nHinzuweisen ist, dass in der Natur die Wohnung W 18 (BLNr. 87) u",
@@ -9986,12 +9986,12 @@
         "U4",
         "U6"
       ],
-      "meters": 680,
+      "meters": 670,
       "minutes": 9,
       "walk": true,
       "at": [
-        48.24044,
-        16.36039
+        48.24043,
+        16.36041
       ]
     },
     "firstSeenAt": "2026-11-12T08:15:31.132Z"
@@ -10010,8 +10010,8 @@
     "area": 125.5,
     "pricePerSqm": 3075.7,
     "deposit": 38600,
-    "latitude": 48.2404393,
-    "longitude": 16.3603904,
+    "latitude": 48.240426,
+    "longitude": 16.3604105,
     "geocodeSource": "official",
     "ownershipType": "BLNr. 90, 204/4251 Anteile - verbunden mit Wohnungseigentum an W 29 \nan der Liegenschaft EZ 722, Grundbuch 01503 Heiligenstadt, BG Döbling, mit \nder Grundstücksnummer 982/20, mit der Adresse 1190 Wien",
     "summary": "BLNr. 90, 204/4251 Anteile - verbunden mit Wohnungseigentum an W 29 \nan der Liegenschaft EZ 722, Grundbuch 01503 Heiligenstadt, BG Döbling, mit \nder Grundstücksnummer 982/20, mit der Adresse 1190 Wien",
@@ -10027,12 +10027,12 @@
         "U4",
         "U6"
       ],
-      "meters": 680,
+      "meters": 670,
       "minutes": 9,
       "walk": true,
       "at": [
-        48.24044,
-        16.36039
+        48.24043,
+        16.36041
       ]
     },
     "firstSeenAt": "2026-11-12T08:15:31.132Z"
@@ -10413,8 +10413,8 @@
     "area": 108,
     "pricePerSqm": 11018.52,
     "deposit": 119000,
-    "latitude": 48.2012215,
-    "longitude": 16.3670145,
+    "latitude": 48.201164,
+    "longitude": 16.3669488,
     "geocodeSource": "official",
     "ownershipType": "Das Gebäude wurde als Zinshaus „Nibelungenhof“ im Jahre 1870/71 in Massivbauweise von den Architekten Johann Romano von Ringe und August Schwendenwein im Zuge der Ringstraßenverbauung mit repräsentati",
     "summary": "Das Gebäude wurde als Zinshaus „Nibelungenhof“ im Jahre 1870/71 in Massivbauweise von den Architekten Johann Romano von Ringe und August Schwendenwein im Zuge der Ringstraßenverbauung mit repräsentati",
@@ -10431,12 +10431,12 @@
         "U2",
         "U4"
       ],
-      "meters": 290,
+      "meters": 300,
       "minutes": 4,
       "walk": true,
       "at": [
-        48.20122,
-        16.36701
+        48.20116,
+        16.36695
       ]
     },
     "firstSeenAt": "2026-11-25T09:49:34.710Z"
@@ -10777,8 +10777,8 @@
     "area": 53,
     "pricePerSqm": 8283.02,
     "deposit": 43900,
-    "latitude": 48.2127239,
-    "longitude": 16.3702618,
+    "latitude": 48.2127781,
+    "longitude": 16.3700323,
     "geocodeSource": "official",
     "ownershipType": "Nicht fertig gestellte/In Renovierung befindliche Wohnung im Mezzanin eines schönen Eckhauses in ruhiger Lage. Ausschließlich hofseitige Ausrichtung, prinzipiell ruhig, aber dunkel. Im Hof montierte K",
     "summary": "Nicht fertig gestellte/In Renovierung befindliche Wohnung im Mezzanin eines schönen Eckhauses in ruhiger Lage. Ausschließlich hofseitige Ausrichtung, prinzipiell ruhig, aber dunkel. Im Hof montierte K",
@@ -10788,18 +10788,258 @@
     "shortReportUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/ad9d68d0baa18ad8c1258ec9002885d3",
     "tenancyStatus": "unknown",
     "tenancyText": "nein",
-    "firstSeenAt": "2026-12-10T15:18:06.833Z",
     "nearestStation": {
       "name": "Herrengasse",
       "lines": [
         "U3"
       ],
+      "meters": 690,
+      "minutes": 9,
+      "walk": true,
+      "at": [
+        48.21278,
+        16.37003
+      ]
+    },
+    "firstSeenAt": "2026-12-10T15:18:06.833Z"
+  },
+  {
+    "id": "wien-6c5b6090319d",
+    "caseNumber": "50 E 27/26m",
+    "auctionDate": "2027-01-27",
+    "address": "1050 Wien Schönbrunner Straße 116/Rechte Wienzeile 169",
+    "district": "1050",
+    "title": "Gerichtliche Versteigerungen",
+    "category": "Eigentumswohnung",
+    "propertyType": "公寓",
+    "estimatedValue": 146000,
+    "minimumBid": 73000,
+    "area": 33,
+    "pricePerSqm": 4424.24,
+    "deposit": 14600,
+    "latitude": 48.193,
+    "longitude": 16.358,
+    "geocodeSource": "approximate",
+    "ownershipType": "siehe Langgutachten",
+    "summary": "siehe Langgutachten",
+    "riskTags": [],
+    "detailUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/alldoc/6c5b6090319d4284c1258eca00428230!OpenDocument",
+    "pdfUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/b65dd606879d5689c1258eca00428237/$file/GA%201050%20Wien%2C%20Rechte%20Wienzeile%20169%20v%2020260916%20GZ%2050%20E%2027_26m.pdf",
+    "shortReportUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/046cce9f565cd290c1258eca00428231",
+    "tenancyStatus": "vacant",
+    "tenancyText": "Die Wohnung ist offensichtlich eigengenutzt und bestandfrei.",
+    "firstSeenAt": "2026-12-11T16:21:40.538Z",
+    "nearestStation": {
+      "name": "Kettenbrückengasse",
+      "lines": [
+        "U4"
+      ],
+      "meters": 530,
+      "minutes": 7,
+      "walk": true,
+      "at": [
+        48.193,
+        16.358
+      ]
+    }
+  },
+  {
+    "id": "wien-bcb15ad07379",
+    "caseNumber": "50 E 30/26b",
+    "auctionDate": "2027-01-27",
+    "address": "1050 Wien Schwarzhorngasse 11",
+    "district": "1050",
+    "title": "Gerichtliche Versteigerungen",
+    "category": "Eigentumswohnung",
+    "propertyType": "公寓",
+    "estimatedValue": 520000,
+    "minimumBid": 260000,
+    "area": 91,
+    "pricePerSqm": 5714.29,
+    "deposit": 52000,
+    "latitude": 48.1872374,
+    "longitude": 16.3535584,
+    "geocodeSource": "official",
+    "ownershipType": "Das Wohnungseigentumsobjekt B-LNr. 49 – Wohnung W 4 liegt im 2. Obergeschoss und hat eine Wohnnutzfläche von 91,04 m².  Man betritt die Wohnung vom Stiegenhaus kommend in den Vorraum, linker Hand ein ",
+    "summary": "Das Wohnungseigentumsobjekt B-LNr. 49 – Wohnung W 4 liegt im 2. Obergeschoss und hat eine Wohnnutzfläche von 91,04 m².  Man betritt die Wohnung vom Stiegenhaus kommend in den Vorraum, linker Hand ein ",
+    "riskTags": [],
+    "detailUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/alldoc/bcb15ad07379f276c1258eca00469d28!OpenDocument",
+    "pdfUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/2128dbcc2b1d7d95c1258eca00469d31/$file/50e30aus26b.pdf",
+    "shortReportUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/676bdf4b9aedb49cc1258eca00469d29",
+    "tenancyStatus": "vacant",
+    "tenancyText": "Die Wohnung ist lt. Auskunft und offensichtlich eigengenutzt.",
+    "firstSeenAt": "2026-12-11T16:21:40.538Z",
+    "nearestStation": {
+      "name": "Pilgramgasse",
+      "lines": [
+        "U4"
+      ],
       "meters": 710,
       "minutes": 9,
       "walk": true,
       "at": [
-        48.21272,
-        16.37026
+        48.18724,
+        16.35356
+      ]
+    }
+  },
+  {
+    "id": "wien-13e16671e11e",
+    "caseNumber": "39 E 11/26p",
+    "auctionDate": "2027-01-11",
+    "address": "1150 Wien Arnsteingasse 29",
+    "district": "1150",
+    "title": "Gerichtliche Versteigerungen",
+    "category": "Sonstiges",
+    "propertyType": "其他",
+    "estimatedValue": 0,
+    "minimumBid": 0,
+    "area": 0,
+    "pricePerSqm": 0,
+    "deposit": 0,
+    "latitude": 48.190628,
+    "longitude": 16.3310821,
+    "geocodeSource": "official",
+    "ownershipType": "",
+    "summary": "",
+    "riskTags": [],
+    "detailUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/alldoc/13e16671e11ef2f0c1258ea5005cc530!OpenDocument",
+    "pdfUrl": "",
+    "shortReportUrl": "",
+    "tenancyStatus": "unknown",
+    "tenancyText": "",
+    "firstSeenAt": "2026-12-11T16:21:40.538Z",
+    "nearestStation": {
+      "name": "Gumpendorfer Straße",
+      "lines": [
+        "U6"
+      ],
+      "meters": 660,
+      "minutes": 9,
+      "walk": true,
+      "at": [
+        48.19063,
+        16.33108
+      ]
+    }
+  },
+  {
+    "id": "wien-7843cecd4535",
+    "caseNumber": "39 E 11/26p",
+    "auctionDate": "2027-01-11",
+    "address": "1150 Wien Arnsteingasse 29",
+    "district": "1150",
+    "title": "Gerichtliche Versteigerungen",
+    "category": "Sonstiges",
+    "propertyType": "其他",
+    "estimatedValue": 0,
+    "minimumBid": 0,
+    "area": 0,
+    "pricePerSqm": 0,
+    "deposit": 0,
+    "latitude": 48.190628,
+    "longitude": 16.3310821,
+    "geocodeSource": "official",
+    "ownershipType": "",
+    "summary": "",
+    "riskTags": [],
+    "detailUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/alldoc/7843cecd45350564c1258ea5005ce619!OpenDocument",
+    "pdfUrl": "",
+    "shortReportUrl": "",
+    "tenancyStatus": "unknown",
+    "tenancyText": "",
+    "firstSeenAt": "2026-12-11T16:21:40.538Z",
+    "nearestStation": {
+      "name": "Gumpendorfer Straße",
+      "lines": [
+        "U6"
+      ],
+      "meters": 660,
+      "minutes": 9,
+      "walk": true,
+      "at": [
+        48.19063,
+        16.33108
+      ]
+    }
+  },
+  {
+    "id": "wien-d858ad4a28dc",
+    "caseNumber": "39 E 11/26p",
+    "auctionDate": "2027-01-11",
+    "address": "1150 Wien Arnsteingasse 29",
+    "district": "1150",
+    "title": "Gerichtliche Versteigerungen",
+    "category": "Sonstiges",
+    "propertyType": "其他",
+    "estimatedValue": 0,
+    "minimumBid": 0,
+    "area": 0,
+    "pricePerSqm": 0,
+    "deposit": 0,
+    "latitude": 48.190628,
+    "longitude": 16.3310821,
+    "geocodeSource": "official",
+    "ownershipType": "",
+    "summary": "",
+    "riskTags": [],
+    "detailUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/alldoc/d858ad4a28dcfe8bc1258ea5005ca5f4!OpenDocument",
+    "pdfUrl": "",
+    "shortReportUrl": "",
+    "tenancyStatus": "unknown",
+    "tenancyText": "",
+    "firstSeenAt": "2026-12-11T16:21:40.538Z",
+    "nearestStation": {
+      "name": "Gumpendorfer Straße",
+      "lines": [
+        "U6"
+      ],
+      "meters": 660,
+      "minutes": 9,
+      "walk": true,
+      "at": [
+        48.19063,
+        16.33108
+      ]
+    }
+  },
+  {
+    "id": "wien-01833ef7113d",
+    "caseNumber": "39 E 11/26p",
+    "auctionDate": "2027-01-11",
+    "address": "1150 Wien Arnsteingasse 29",
+    "district": "1150",
+    "title": "Gerichtliche Versteigerungen",
+    "category": "Sonstiges",
+    "propertyType": "其他",
+    "estimatedValue": 0,
+    "minimumBid": 0,
+    "area": 0,
+    "pricePerSqm": 0,
+    "deposit": 0,
+    "latitude": 48.190628,
+    "longitude": 16.3310821,
+    "geocodeSource": "official",
+    "ownershipType": "",
+    "summary": "",
+    "riskTags": [],
+    "detailUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/alldoc/01833ef7113d76adc1258eca0039efc7!OpenDocument",
+    "pdfUrl": "",
+    "shortReportUrl": "",
+    "tenancyStatus": "unknown",
+    "tenancyText": "",
+    "firstSeenAt": "2026-12-11T16:21:40.538Z",
+    "nearestStation": {
+      "name": "Gumpendorfer Straße",
+      "lines": [
+        "U6"
+      ],
+      "meters": 660,
+      "minutes": 9,
+      "walk": true,
+      "at": [
+        48.19063,
+        16.33108
       ]
     }
   }
