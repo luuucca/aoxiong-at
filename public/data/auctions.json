@@ -8016,8 +8016,8 @@
     "area": 96.72,
     "pricePerSqm": 2264.27,
     "deposit": 21900,
-    "latitude": 48.2026283,
-    "longitude": 16.3551892,
+    "latitude": 48.202595,
+    "longitude": 16.3550757,
     "geocodeSource": "official",
     "ownershipType": "Mehrparteienhaus in 1070 Wien, Siebensterngasse 16A;\nBj. 1870, weitgehend historisch erhalten; Keller, EG, 1. – 4. Stock, DG nachträglich ausgebaut; Haus in durchschnittlichem Erhaltungszustand, Perso",
     "summary": "约 1870 年建老楼的 2 楼，1996–2000 年加建阁楼，电梯停半层，楼况中等。W 7 面积 96.72㎡，两室一小间、厨房内设洗浴、WC、临街阳台，可对流通风，燃气壁挂炉，状况中等，部分使用痕迹重，大致符合图纸，地下储藏不明。自 1982 年无限期出租，现租客 2005 年经判决承接，主租金净 €215.69/月（€2.23/㎡）。收益法算得 €224,218，扣贷款余额 €5,038，估值约 €2,266/㎡。楼内 2023 年贷款 €67,000 修楼板，本套月摊 €55.36；维修基金仅 €2,878，可能修地窖拱顶。",
@@ -8037,12 +8037,12 @@
         "U2",
         "U3"
       ],
-      "meters": 450,
+      "meters": 460,
       "minutes": 6,
       "walk": true,
       "at": [
-        48.20263,
-        16.35519
+        48.2026,
+        16.35508
       ]
     },
     "summarizedAt": "2026-11-07T12:22:18.222Z",
@@ -8286,8 +8286,8 @@
     "area": 2054,
     "pricePerSqm": 1937.68,
     "deposit": 398000,
-    "latitude": 48.2207251,
-    "longitude": 16.2933998,
+    "latitude": 48.2177687,
+    "longitude": 16.3066079,
     "geocodeSource": "official",
     "ownershipType": "Das Büro B1 Stiege IIf erstreckt sich über das Erdgeschoss sowie das 1. und 2. Obergeschoss. Im Kellergeschoss befinden sich insgesamt 20 Tiefgaragenstellplätze.\nDie Nutzfläche beträgt im Erdgeschoss ",
     "summary": "Das Büro B1 Stiege IIf erstreckt sich über das Erdgeschoss sowie das 1. und 2. Obergeschoss. Im Kellergeschoss befinden sich insgesamt 20 Tiefgaragenstellplätze.\nDie Nutzfläche beträgt im Erdgeschoss ",
@@ -8302,12 +8302,12 @@
       "lines": [
         "U3"
       ],
-      "meters": 2080,
-      "minutes": 28,
+      "meters": 1130,
+      "minutes": 15,
       "walk": true,
       "at": [
-        48.22073,
-        16.2934
+        48.21777,
+        16.30661
       ]
     },
     "firstSeenAt": "2026-10-29T07:01:16.473Z"
@@ -8691,8 +8691,8 @@
     "area": 221.52,
     "pricePerSqm": 609.43,
     "deposit": 13500,
-    "latitude": 48.2106756,
-    "longitude": 16.3307587,
+    "latitude": 48.2105549,
+    "longitude": 16.3306764,
     "geocodeSource": "official",
     "ownershipType": "Lager mit Rohdachboden",
     "summary": "实为 23/845 份额：地下 Lager 11.18㎡（现作婴儿车和单车间）、未改建阁楼 258.19㎡及 3 个储物间；221.52㎡ 是规划面积。改建许可已于 2024-10-11 失效，需重新报建并加电梯。屋架部分受损。残值法（售价 €6,000/㎡、造价 €3,700/㎡）估值 €135,000（约 €523/㎡ 阁楼）。2021 年购入价 €237,000，合同含开工和完工期限。土地册有 §27 WEG 诉讼注记。",
@@ -8712,12 +8712,12 @@
       "lines": [
         "U6"
       ],
-      "meters": 800,
+      "meters": 810,
       "minutes": 11,
       "walk": true,
       "at": [
-        48.21068,
-        16.33076
+        48.21055,
+        16.33068
       ]
     },
     "summarizedAt": "2026-11-07T12:22:18.222Z",
@@ -9329,8 +9329,8 @@
     "area": 98.56,
     "pricePerSqm": 8979.3,
     "deposit": 88500,
-    "latitude": 48.2627708,
-    "longitude": 16.3317689,
+    "latitude": 48.2565432,
+    "longitude": 16.3404303,
     "geocodeSource": "official",
     "ownershipType": "ohne Zubehör",
     "summary": "ohne Zubehör",
@@ -9345,12 +9345,12 @@
       "lines": [
         "U4"
       ],
-      "meters": 3560,
-      "minutes": 47,
+      "meters": 2600,
+      "minutes": 35,
       "walk": true,
       "at": [
-        48.26277,
-        16.33177
+        48.25654,
+        16.34043
       ]
     },
     "firstSeenAt": "2026-11-10T08:19:50.811Z"
@@ -9369,8 +9369,8 @@
     "area": 241.49,
     "pricePerSqm": 8116.28,
     "deposit": 196000,
-    "latitude": 48.2627708,
-    "longitude": 16.3317689,
+    "latitude": 48.2565432,
+    "longitude": 16.3404303,
     "geocodeSource": "official",
     "ownershipType": "Wohnung Top 1.06 befindet sich im 2. und 3. OG bestehend aus:\nVorraum, 3 Zimmer, 3 Bad u WC, Schrankraum, Wirtschaftsraum, Wohnzimmer, Wohnküche, Terrassenflächen",
     "summary": "Wohnung Top 1.06 befindet sich im 2. und 3. OG bestehend aus:\nVorraum, 3 Zimmer, 3 Bad u WC, Schrankraum, Wirtschaftsraum, Wohnzimmer, Wohnküche, Terrassenflächen",
@@ -9385,12 +9385,12 @@
       "lines": [
         "U4"
       ],
-      "meters": 3560,
-      "minutes": 47,
+      "meters": 2600,
+      "minutes": 35,
       "walk": true,
       "at": [
-        48.26277,
-        16.33177
+        48.25654,
+        16.34043
       ]
     },
     "firstSeenAt": "2026-11-10T08:19:50.811Z"
@@ -9409,8 +9409,8 @@
     "area": 214.82,
     "pricePerSqm": 8053.25,
     "deposit": 173000,
-    "latitude": 48.2627708,
-    "longitude": 16.3317689,
+    "latitude": 48.2565432,
+    "longitude": 16.3404303,
     "geocodeSource": "official",
     "ownershipType": "Wohnung befindet sich im EG, bestehend aus Vorraum, 4 Zimmer, 3 Bäder, Saune, WC, Abstellraum, Galerie und Wohnküche, Terrasse und Garten",
     "summary": "Wohnung befindet sich im EG, bestehend aus Vorraum, 4 Zimmer, 3 Bäder, Saune, WC, Abstellraum, Galerie und Wohnküche, Terrasse und Garten",
@@ -9425,12 +9425,12 @@
       "lines": [
         "U4"
       ],
-      "meters": 3560,
-      "minutes": 47,
+      "meters": 2600,
+      "minutes": 35,
       "walk": true,
       "at": [
-        48.26277,
-        16.33177
+        48.25654,
+        16.34043
       ]
     },
     "firstSeenAt": "2026-11-10T08:19:50.811Z"
@@ -9529,8 +9529,8 @@
     "area": 0,
     "pricePerSqm": 0,
     "deposit": 3000,
-    "latitude": 48.2627708,
-    "longitude": 16.3317689,
+    "latitude": 48.2565432,
+    "longitude": 16.3404303,
     "geocodeSource": "official",
     "ownershipType": "",
     "summary": "",
@@ -9545,12 +9545,12 @@
       "lines": [
         "U4"
       ],
-      "meters": 3560,
-      "minutes": 47,
+      "meters": 2600,
+      "minutes": 35,
       "walk": true,
       "at": [
-        48.26277,
-        16.33177
+        48.25654,
+        16.34043
       ]
     },
     "firstSeenAt": "2026-11-10T08:19:50.811Z"
@@ -9569,8 +9569,8 @@
     "area": 0,
     "pricePerSqm": 0,
     "deposit": 3000,
-    "latitude": 48.2627708,
-    "longitude": 16.3317689,
+    "latitude": 48.2565432,
+    "longitude": 16.3404303,
     "geocodeSource": "official",
     "ownershipType": "",
     "summary": "",
@@ -9585,12 +9585,12 @@
       "lines": [
         "U4"
       ],
-      "meters": 3560,
-      "minutes": 47,
+      "meters": 2600,
+      "minutes": 35,
       "walk": true,
       "at": [
-        48.26277,
-        16.33177
+        48.25654,
+        16.34043
       ]
     },
     "firstSeenAt": "2026-11-10T08:19:50.811Z"
@@ -9609,8 +9609,8 @@
     "area": 0,
     "pricePerSqm": 0,
     "deposit": 3000,
-    "latitude": 48.2627708,
-    "longitude": 16.3317689,
+    "latitude": 48.2565432,
+    "longitude": 16.3404303,
     "geocodeSource": "official",
     "ownershipType": "",
     "summary": "",
@@ -9625,12 +9625,12 @@
       "lines": [
         "U4"
       ],
-      "meters": 3560,
-      "minutes": 47,
+      "meters": 2600,
+      "minutes": 35,
       "walk": true,
       "at": [
-        48.26277,
-        16.33177
+        48.25654,
+        16.34043
       ]
     },
     "firstSeenAt": "2026-11-10T08:19:50.811Z"
@@ -9649,8 +9649,8 @@
     "area": 0,
     "pricePerSqm": 0,
     "deposit": 3000,
-    "latitude": 48.2627708,
-    "longitude": 16.3317689,
+    "latitude": 48.2565432,
+    "longitude": 16.3404303,
     "geocodeSource": "official",
     "ownershipType": "",
     "summary": "",
@@ -9665,12 +9665,12 @@
       "lines": [
         "U4"
       ],
-      "meters": 3560,
-      "minutes": 47,
+      "meters": 2600,
+      "minutes": 35,
       "walk": true,
       "at": [
-        48.26277,
-        16.33177
+        48.25654,
+        16.34043
       ]
     },
     "firstSeenAt": "2026-11-10T08:19:50.811Z"
@@ -9689,8 +9689,8 @@
     "area": 0,
     "pricePerSqm": 0,
     "deposit": 3150,
-    "latitude": 48.2627708,
-    "longitude": 16.3317689,
+    "latitude": 48.2565432,
+    "longitude": 16.3404303,
     "geocodeSource": "official",
     "ownershipType": "",
     "summary": "",
@@ -9705,12 +9705,12 @@
       "lines": [
         "U4"
       ],
-      "meters": 3560,
-      "minutes": 47,
+      "meters": 2600,
+      "minutes": 35,
       "walk": true,
       "at": [
-        48.26277,
-        16.33177
+        48.25654,
+        16.34043
       ]
     },
     "firstSeenAt": "2026-11-10T08:19:50.811Z"
@@ -9729,8 +9729,8 @@
     "area": 0,
     "pricePerSqm": 0,
     "deposit": 3000,
-    "latitude": 48.2627708,
-    "longitude": 16.3317689,
+    "latitude": 48.2565432,
+    "longitude": 16.3404303,
     "geocodeSource": "official",
     "ownershipType": "",
     "summary": "",
@@ -9745,12 +9745,12 @@
       "lines": [
         "U4"
       ],
-      "meters": 3560,
-      "minutes": 47,
+      "meters": 2600,
+      "minutes": 35,
       "walk": true,
       "at": [
-        48.26277,
-        16.33177
+        48.25654,
+        16.34043
       ]
     },
     "firstSeenAt": "2026-11-10T08:19:50.811Z"
@@ -9769,8 +9769,8 @@
     "area": 0,
     "pricePerSqm": 0,
     "deposit": 3150,
-    "latitude": 48.2627708,
-    "longitude": 16.3317689,
+    "latitude": 48.2565432,
+    "longitude": 16.3404303,
     "geocodeSource": "official",
     "ownershipType": "",
     "summary": "",
@@ -9785,12 +9785,12 @@
       "lines": [
         "U4"
       ],
-      "meters": 3560,
-      "minutes": 47,
+      "meters": 2600,
+      "minutes": 35,
       "walk": true,
       "at": [
-        48.26277,
-        16.33177
+        48.25654,
+        16.34043
       ]
     },
     "firstSeenAt": "2026-11-10T08:19:50.811Z"
@@ -9969,8 +9969,8 @@
     "area": 110,
     "pricePerSqm": 2963.64,
     "deposit": 32600,
-    "latitude": 48.240426,
-    "longitude": 16.3604105,
+    "latitude": 48.2404393,
+    "longitude": 16.3603904,
     "geocodeSource": "official",
     "ownershipType": "BLNr. 87, 117/4251 Anteile - verbunden mit Wohnungseigentum an W 18 \nBLNr. 88, 68/4251 Anteile - verbunden mit Wohnungseigentum an W 17\nHinzuweisen ist, dass in der Natur die Wohnung W 18 (BLNr. 87) u",
     "summary": "BLNr. 87, 117/4251 Anteile - verbunden mit Wohnungseigentum an W 18 \nBLNr. 88, 68/4251 Anteile - verbunden mit Wohnungseigentum an W 17\nHinzuweisen ist, dass in der Natur die Wohnung W 18 (BLNr. 87) u",
@@ -9986,12 +9986,12 @@
         "U4",
         "U6"
       ],
-      "meters": 670,
+      "meters": 680,
       "minutes": 9,
       "walk": true,
       "at": [
-        48.24043,
-        16.36041
+        48.24044,
+        16.36039
       ]
     },
     "firstSeenAt": "2026-11-12T08:15:31.132Z"
@@ -10010,8 +10010,8 @@
     "area": 125.5,
     "pricePerSqm": 3075.7,
     "deposit": 38600,
-    "latitude": 48.240426,
-    "longitude": 16.3604105,
+    "latitude": 48.2404393,
+    "longitude": 16.3603904,
     "geocodeSource": "official",
     "ownershipType": "BLNr. 90, 204/4251 Anteile - verbunden mit Wohnungseigentum an W 29 \nan der Liegenschaft EZ 722, Grundbuch 01503 Heiligenstadt, BG Döbling, mit \nder Grundstücksnummer 982/20, mit der Adresse 1190 Wien",
     "summary": "BLNr. 90, 204/4251 Anteile - verbunden mit Wohnungseigentum an W 29 \nan der Liegenschaft EZ 722, Grundbuch 01503 Heiligenstadt, BG Döbling, mit \nder Grundstücksnummer 982/20, mit der Adresse 1190 Wien",
@@ -10027,12 +10027,12 @@
         "U4",
         "U6"
       ],
-      "meters": 670,
+      "meters": 680,
       "minutes": 9,
       "walk": true,
       "at": [
-        48.24043,
-        16.36041
+        48.24044,
+        16.36039
       ]
     },
     "firstSeenAt": "2026-11-12T08:15:31.132Z"
@@ -10413,8 +10413,8 @@
     "area": 108,
     "pricePerSqm": 11018.52,
     "deposit": 119000,
-    "latitude": 48.201164,
-    "longitude": 16.3669488,
+    "latitude": 48.2011376,
+    "longitude": 16.3669336,
     "geocodeSource": "official",
     "ownershipType": "Das Gebäude wurde als Zinshaus „Nibelungenhof“ im Jahre 1870/71 in Massivbauweise von den Architekten Johann Romano von Ringe und August Schwendenwein im Zuge der Ringstraßenverbauung mit repräsentati",
     "summary": "Das Gebäude wurde als Zinshaus „Nibelungenhof“ im Jahre 1870/71 in Massivbauweise von den Architekten Johann Romano von Ringe und August Schwendenwein im Zuge der Ringstraßenverbauung mit repräsentati",
@@ -10435,8 +10435,8 @@
       "minutes": 4,
       "walk": true,
       "at": [
-        48.20116,
-        16.36695
+        48.20114,
+        16.36693
       ]
     },
     "firstSeenAt": "2026-11-25T09:49:34.710Z"
@@ -10777,8 +10777,8 @@
     "area": 53,
     "pricePerSqm": 8283.02,
     "deposit": 43900,
-    "latitude": 48.2127781,
-    "longitude": 16.3700323,
+    "latitude": 48.2127239,
+    "longitude": 16.3702618,
     "geocodeSource": "official",
     "ownershipType": "Nicht fertig gestellte/In Renovierung befindliche Wohnung im Mezzanin eines schönen Eckhauses in ruhiger Lage. Ausschließlich hofseitige Ausrichtung, prinzipiell ruhig, aber dunkel. Im Hof montierte K",
     "summary": "Nicht fertig gestellte/In Renovierung befindliche Wohnung im Mezzanin eines schönen Eckhauses in ruhiger Lage. Ausschließlich hofseitige Ausrichtung, prinzipiell ruhig, aber dunkel. Im Hof montierte K",
@@ -10793,12 +10793,12 @@
       "lines": [
         "U3"
       ],
-      "meters": 690,
+      "meters": 710,
       "minutes": 9,
       "walk": true,
       "at": [
-        48.21278,
-        16.37003
+        48.21272,
+        16.37026
       ]
     },
     "firstSeenAt": "2026-12-10T15:18:06.833Z"
@@ -10817,9 +10817,9 @@
     "area": 33,
     "pricePerSqm": 4424.24,
     "deposit": 14600,
-    "latitude": 48.193,
-    "longitude": 16.358,
-    "geocodeSource": "approximate",
+    "latitude": 48.1882586,
+    "longitude": 16.3461219,
+    "geocodeSource": "official",
     "ownershipType": "siehe Langgutachten",
     "summary": "siehe Langgutachten",
     "riskTags": [],
@@ -10828,20 +10828,20 @@
     "shortReportUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/046cce9f565cd290c1258eca00428231",
     "tenancyStatus": "vacant",
     "tenancyText": "Die Wohnung ist offensichtlich eigengenutzt und bestandfrei.",
-    "firstSeenAt": "2026-12-11T16:21:40.538Z",
     "nearestStation": {
-      "name": "Kettenbrückengasse",
+      "name": "Margaretengürtel",
       "lines": [
         "U4"
       ],
-      "meters": 530,
-      "minutes": 7,
+      "meters": 270,
+      "minutes": 4,
       "walk": true,
       "at": [
-        48.193,
-        16.358
+        48.18826,
+        16.34612
       ]
-    }
+    },
+    "firstSeenAt": "2026-12-11T16:21:40.538Z"
   },
   {
     "id": "wien-bcb15ad07379",
@@ -10868,7 +10868,6 @@
     "shortReportUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/676bdf4b9aedb49cc1258eca00469d29",
     "tenancyStatus": "vacant",
     "tenancyText": "Die Wohnung ist lt. Auskunft und offensichtlich eigengenutzt.",
-    "firstSeenAt": "2026-12-11T16:21:40.538Z",
     "nearestStation": {
       "name": "Pilgramgasse",
       "lines": [
@@ -10881,7 +10880,8 @@
         48.18724,
         16.35356
       ]
-    }
+    },
+    "firstSeenAt": "2026-12-11T16:21:40.538Z"
   },
   {
     "id": "wien-13e16671e11e",
@@ -10908,7 +10908,6 @@
     "shortReportUrl": "",
     "tenancyStatus": "unknown",
     "tenancyText": "",
-    "firstSeenAt": "2026-12-11T16:21:40.538Z",
     "nearestStation": {
       "name": "Gumpendorfer Straße",
       "lines": [
@@ -10921,7 +10920,8 @@
         48.19063,
         16.33108
       ]
-    }
+    },
+    "firstSeenAt": "2026-12-11T16:21:40.538Z"
   },
   {
     "id": "wien-7843cecd4535",
@@ -10948,7 +10948,6 @@
     "shortReportUrl": "",
     "tenancyStatus": "unknown",
     "tenancyText": "",
-    "firstSeenAt": "2026-12-11T16:21:40.538Z",
     "nearestStation": {
       "name": "Gumpendorfer Straße",
       "lines": [
@@ -10961,7 +10960,8 @@
         48.19063,
         16.33108
       ]
-    }
+    },
+    "firstSeenAt": "2026-12-11T16:21:40.538Z"
   },
   {
     "id": "wien-d858ad4a28dc",
@@ -10988,7 +10988,6 @@
     "shortReportUrl": "",
     "tenancyStatus": "unknown",
     "tenancyText": "",
-    "firstSeenAt": "2026-12-11T16:21:40.538Z",
     "nearestStation": {
       "name": "Gumpendorfer Straße",
       "lines": [
@@ -11001,7 +11000,8 @@
         48.19063,
         16.33108
       ]
-    }
+    },
+    "firstSeenAt": "2026-12-11T16:21:40.538Z"
   },
   {
     "id": "wien-01833ef7113d",
@@ -11028,7 +11028,6 @@
     "shortReportUrl": "",
     "tenancyStatus": "unknown",
     "tenancyText": "",
-    "firstSeenAt": "2026-12-11T16:21:40.538Z",
     "nearestStation": {
       "name": "Gumpendorfer Straße",
       "lines": [
@@ -11041,6 +11040,7 @@
         48.19063,
         16.33108
       ]
-    }
+    },
+    "firstSeenAt": "2026-12-11T16:21:40.538Z"
   }
 ]
