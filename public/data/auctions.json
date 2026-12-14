@@ -8866,8 +8866,8 @@
     "area": 922.04,
     "pricePerSqm": 369.83,
     "deposit": 34100,
-    "latitude": 48.2004616,
-    "longitude": 16.3445256,
+    "latitude": 48.2004657,
+    "longitude": 16.3446478,
     "geocodeSource": "official",
     "ownershipType": "Wohnungseigentumsobjekt an Tankstelle in 1070 Wien, Seidengasse 12 ident mit Zieglergasse 27;\n---\nsiebengeschoßige Wohnhausanlage aus Bj 1966 mit ausgebautem Dachgeschoss, bestehend aus drei Stiegen d",
     "summary": "1966 年住宅楼底层的加油站与轮胎仓库 Top 1a，已打通，合并估值，共 922.04㎡，状况简单实用。2022 年 3 月起无限期整体出租，可转租，净主租金 €1,200，指数调整后约 €1,365/月（约 €1.48/㎡），但提供的租约双方均未签字。收益法约 €41.3 万，因垃圾房归属、实际面积和强制车位不清扣 15%，再扣押金，估值约 €34.1 万。两单元月费合计约 €2,536。经营涉及危险品，污染未排除但无迹象。",
@@ -8892,8 +8892,8 @@
       "minutes": 6,
       "walk": true,
       "at": [
-        48.20046,
-        16.34453
+        48.20047,
+        16.34465
       ]
     },
     "summarizedAt": "2026-11-07T12:22:18.222Z",
@@ -9329,8 +9329,8 @@
     "area": 98.56,
     "pricePerSqm": 8979.3,
     "deposit": 88500,
-    "latitude": 48.2565432,
-    "longitude": 16.3404303,
+    "latitude": 48.2657929,
+    "longitude": 16.3244002,
     "geocodeSource": "official",
     "ownershipType": "ohne Zubehör",
     "summary": "ohne Zubehör",
@@ -9345,12 +9345,12 @@
       "lines": [
         "U4"
       ],
-      "meters": 2600,
-      "minutes": 35,
+      "meters": 4600,
+      "minutes": 61,
       "walk": true,
       "at": [
-        48.25654,
-        16.34043
+        48.26579,
+        16.3244
       ]
     },
     "firstSeenAt": "2026-11-10T08:19:50.811Z"
@@ -9369,8 +9369,8 @@
     "area": 241.49,
     "pricePerSqm": 8116.28,
     "deposit": 196000,
-    "latitude": 48.2565432,
-    "longitude": 16.3404303,
+    "latitude": 48.2657929,
+    "longitude": 16.3244002,
     "geocodeSource": "official",
     "ownershipType": "Wohnung Top 1.06 befindet sich im 2. und 3. OG bestehend aus:\nVorraum, 3 Zimmer, 3 Bad u WC, Schrankraum, Wirtschaftsraum, Wohnzimmer, Wohnküche, Terrassenflächen",
     "summary": "Wohnung Top 1.06 befindet sich im 2. und 3. OG bestehend aus:\nVorraum, 3 Zimmer, 3 Bad u WC, Schrankraum, Wirtschaftsraum, Wohnzimmer, Wohnküche, Terrassenflächen",
@@ -9385,12 +9385,12 @@
       "lines": [
         "U4"
       ],
-      "meters": 2600,
-      "minutes": 35,
+      "meters": 4600,
+      "minutes": 61,
       "walk": true,
       "at": [
-        48.25654,
-        16.34043
+        48.26579,
+        16.3244
       ]
     },
     "firstSeenAt": "2026-11-10T08:19:50.811Z"
@@ -9409,8 +9409,8 @@
     "area": 214.82,
     "pricePerSqm": 8053.25,
     "deposit": 173000,
-    "latitude": 48.2565432,
-    "longitude": 16.3404303,
+    "latitude": 48.2657929,
+    "longitude": 16.3244002,
     "geocodeSource": "official",
     "ownershipType": "Wohnung befindet sich im EG, bestehend aus Vorraum, 4 Zimmer, 3 Bäder, Saune, WC, Abstellraum, Galerie und Wohnküche, Terrasse und Garten",
     "summary": "Wohnung befindet sich im EG, bestehend aus Vorraum, 4 Zimmer, 3 Bäder, Saune, WC, Abstellraum, Galerie und Wohnküche, Terrasse und Garten",
@@ -9425,12 +9425,12 @@
       "lines": [
         "U4"
       ],
-      "meters": 2600,
-      "minutes": 35,
+      "meters": 4600,
+      "minutes": 61,
       "walk": true,
       "at": [
-        48.25654,
-        16.34043
+        48.26579,
+        16.3244
       ]
     },
     "firstSeenAt": "2026-11-10T08:19:50.811Z"
@@ -9529,8 +9529,8 @@
     "area": 0,
     "pricePerSqm": 0,
     "deposit": 3000,
-    "latitude": 48.2565432,
-    "longitude": 16.3404303,
+    "latitude": 48.2657929,
+    "longitude": 16.3244002,
     "geocodeSource": "official",
     "ownershipType": "",
     "summary": "",
@@ -9545,12 +9545,12 @@
       "lines": [
         "U4"
       ],
-      "meters": 2600,
-      "minutes": 35,
+      "meters": 4600,
+      "minutes": 61,
       "walk": true,
       "at": [
-        48.25654,
-        16.34043
+        48.26579,
+        16.3244
       ]
     },
     "firstSeenAt": "2026-11-10T08:19:50.811Z"
@@ -9569,8 +9569,8 @@
     "area": 0,
     "pricePerSqm": 0,
     "deposit": 3000,
-    "latitude": 48.2565432,
-    "longitude": 16.3404303,
+    "latitude": 48.2657929,
+    "longitude": 16.3244002,
     "geocodeSource": "official",
     "ownershipType": "",
     "summary": "",
@@ -9585,12 +9585,12 @@
       "lines": [
         "U4"
       ],
-      "meters": 2600,
-      "minutes": 35,
+      "meters": 4600,
+      "minutes": 61,
       "walk": true,
       "at": [
-        48.25654,
-        16.34043
+        48.26579,
+        16.3244
       ]
     },
     "firstSeenAt": "2026-11-10T08:19:50.811Z"
@@ -9609,8 +9609,8 @@
     "area": 0,
     "pricePerSqm": 0,
     "deposit": 3000,
-    "latitude": 48.2565432,
-    "longitude": 16.3404303,
+    "latitude": 48.2657929,
+    "longitude": 16.3244002,
     "geocodeSource": "official",
     "ownershipType": "",
     "summary": "",
@@ -9625,12 +9625,12 @@
       "lines": [
         "U4"
       ],
-      "meters": 2600,
-      "minutes": 35,
+      "meters": 4600,
+      "minutes": 61,
       "walk": true,
       "at": [
-        48.25654,
-        16.34043
+        48.26579,
+        16.3244
       ]
     },
     "firstSeenAt": "2026-11-10T08:19:50.811Z"
@@ -9649,8 +9649,8 @@
     "area": 0,
     "pricePerSqm": 0,
     "deposit": 3000,
-    "latitude": 48.2565432,
-    "longitude": 16.3404303,
+    "latitude": 48.2657929,
+    "longitude": 16.3244002,
     "geocodeSource": "official",
     "ownershipType": "",
     "summary": "",
@@ -9665,12 +9665,12 @@
       "lines": [
         "U4"
       ],
-      "meters": 2600,
-      "minutes": 35,
+      "meters": 4600,
+      "minutes": 61,
       "walk": true,
       "at": [
-        48.25654,
-        16.34043
+        48.26579,
+        16.3244
       ]
     },
     "firstSeenAt": "2026-11-10T08:19:50.811Z"
@@ -9689,8 +9689,8 @@
     "area": 0,
     "pricePerSqm": 0,
     "deposit": 3150,
-    "latitude": 48.2565432,
-    "longitude": 16.3404303,
+    "latitude": 48.2657929,
+    "longitude": 16.3244002,
     "geocodeSource": "official",
     "ownershipType": "",
     "summary": "",
@@ -9705,12 +9705,12 @@
       "lines": [
         "U4"
       ],
-      "meters": 2600,
-      "minutes": 35,
+      "meters": 4600,
+      "minutes": 61,
       "walk": true,
       "at": [
-        48.25654,
-        16.34043
+        48.26579,
+        16.3244
       ]
     },
     "firstSeenAt": "2026-11-10T08:19:50.811Z"
@@ -9729,8 +9729,8 @@
     "area": 0,
     "pricePerSqm": 0,
     "deposit": 3000,
-    "latitude": 48.2565432,
-    "longitude": 16.3404303,
+    "latitude": 48.2657929,
+    "longitude": 16.3244002,
     "geocodeSource": "official",
     "ownershipType": "",
     "summary": "",
@@ -9745,12 +9745,12 @@
       "lines": [
         "U4"
       ],
-      "meters": 2600,
-      "minutes": 35,
+      "meters": 4600,
+      "minutes": 61,
       "walk": true,
       "at": [
-        48.25654,
-        16.34043
+        48.26579,
+        16.3244
       ]
     },
     "firstSeenAt": "2026-11-10T08:19:50.811Z"
@@ -9769,8 +9769,8 @@
     "area": 0,
     "pricePerSqm": 0,
     "deposit": 3150,
-    "latitude": 48.2565432,
-    "longitude": 16.3404303,
+    "latitude": 48.2657929,
+    "longitude": 16.3244002,
     "geocodeSource": "official",
     "ownershipType": "",
     "summary": "",
@@ -9785,12 +9785,12 @@
       "lines": [
         "U4"
       ],
-      "meters": 2600,
-      "minutes": 35,
+      "meters": 4600,
+      "minutes": 61,
       "walk": true,
       "at": [
-        48.25654,
-        16.34043
+        48.26579,
+        16.3244
       ]
     },
     "firstSeenAt": "2026-11-10T08:19:50.811Z"
@@ -10413,8 +10413,8 @@
     "area": 108,
     "pricePerSqm": 11018.52,
     "deposit": 119000,
-    "latitude": 48.2011376,
-    "longitude": 16.3669336,
+    "latitude": 48.2012215,
+    "longitude": 16.3670145,
     "geocodeSource": "official",
     "ownershipType": "Das Gebäude wurde als Zinshaus „Nibelungenhof“ im Jahre 1870/71 in Massivbauweise von den Architekten Johann Romano von Ringe und August Schwendenwein im Zuge der Ringstraßenverbauung mit repräsentati",
     "summary": "Das Gebäude wurde als Zinshaus „Nibelungenhof“ im Jahre 1870/71 in Massivbauweise von den Architekten Johann Romano von Ringe und August Schwendenwein im Zuge der Ringstraßenverbauung mit repräsentati",
@@ -10431,12 +10431,12 @@
         "U2",
         "U4"
       ],
-      "meters": 300,
+      "meters": 290,
       "minutes": 4,
       "walk": true,
       "at": [
-        48.20114,
-        16.36693
+        48.20122,
+        16.36701
       ]
     },
     "firstSeenAt": "2026-11-25T09:49:34.710Z"
@@ -11042,5 +11042,245 @@
       ]
     },
     "firstSeenAt": "2026-12-11T16:21:40.538Z"
+  },
+  {
+    "id": "wien-b47b0426c5b8",
+    "caseNumber": "20 E 17/24v",
+    "auctionDate": "2027-01-29",
+    "address": "1220 Wien Kratochwjlestraße 10",
+    "district": "1220",
+    "title": "Gerichtliche Versteigerungen",
+    "category": "Sonstiges",
+    "propertyType": "地皮",
+    "estimatedValue": 894000,
+    "minimumBid": 447000,
+    "area": 0,
+    "pricePerSqm": 0,
+    "deposit": 89400,
+    "latitude": 48.236727,
+    "longitude": 16.4223574,
+    "geocodeSource": "official",
+    "ownershipType": "Im gegenständlichen Fall handelt es sich um eine quasi unbebaute Liegenschaft, welche von nahezu allen Seiten von mehrgeschossigen Gebäuden (Obelixturm, SEG Apartment Tower, etc.) umschlossen ist, was",
+    "summary": "Im gegenständlichen Fall handelt es sich um eine quasi unbebaute Liegenschaft, welche von nahezu allen Seiten von mehrgeschossigen Gebäuden (Obelixturm, SEG Apartment Tower, etc.) umschlossen ist, was",
+    "riskTags": [],
+    "detailUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/alldoc/b47b0426c5b81a36c1258ecd00397591!OpenDocument",
+    "pdfUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/2f06e6e3d8d1b192c1258ecd00397597/$file/GA%201220%20Wien%2C%20Kratochwjlestra%C3%9Fe%2010_(BG%20Donaustadt)_final.pdf",
+    "shortReportUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/ce0f9ec01ccec995c1258ecd00397592",
+    "tenancyStatus": "unknown",
+    "tenancyText": "nur für Werbewände",
+    "firstSeenAt": "2026-12-14T15:33:15.734Z",
+    "nearestStation": {
+      "name": "Alte Donau",
+      "lines": [
+        "U1"
+      ],
+      "meters": 390,
+      "minutes": 5,
+      "walk": true,
+      "at": [
+        48.23673,
+        16.42236
+      ]
+    }
+  },
+  {
+    "id": "wien-7ee043cc7a56",
+    "caseNumber": "20 E 28/26i",
+    "auctionDate": "2027-01-29",
+    "address": "1220 Wien Oberdorfstraße 9 ident Eibengasse 63",
+    "district": "1220",
+    "title": "Gerichtliche Versteigerungen",
+    "category": "Wohnungseigentumsobjekt",
+    "propertyType": "公寓",
+    "estimatedValue": 348000,
+    "minimumBid": 174000,
+    "area": 89.35,
+    "pricePerSqm": 3894.8,
+    "deposit": 34800,
+    "latitude": 48.2183144,
+    "longitude": 16.4801024,
+    "geocodeSource": "official",
+    "ownershipType": "Bei der bewertungsgegenständlichen Wohnung W Stiege 02.14 handelt es sich um eine im 3. Obergeschoß situierte Dreizimmerwohnung. Der Vorraum mündet über einen offenen Durchgang in die Wohnküche. Von e",
+    "summary": "Bei der bewertungsgegenständlichen Wohnung W Stiege 02.14 handelt es sich um eine im 3. Obergeschoß situierte Dreizimmerwohnung. Der Vorraum mündet über einen offenen Durchgang in die Wohnküche. Von e",
+    "riskTags": [],
+    "detailUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/alldoc/7ee043cc7a5670e2c1258ecd00385a8f!OpenDocument",
+    "pdfUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/c8c7b9f0f908b796c1258ecd00385a92/$file/Gutachten_Eibengasse_63.pdf",
+    "shortReportUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/6ffbd2464b3dda9cc1258ecd00385a90",
+    "tenancyStatus": "vacant",
+    "tenancyText": "Die Einheit wird eigengenutzt. Über etwaige Bestands- und Nutzungsrechte liegen keine Informationen vor.",
+    "firstSeenAt": "2026-12-14T15:33:15.734Z",
+    "nearestStation": {
+      "name": "Aspernstraße",
+      "lines": [
+        "U2"
+      ],
+      "meters": 780,
+      "minutes": 10,
+      "walk": true,
+      "at": [
+        48.21831,
+        16.4801
+      ]
+    }
+  },
+  {
+    "id": "wien-d5c0c6913aa0",
+    "caseNumber": "20 E 39/25f",
+    "auctionDate": "2027-01-29",
+    "address": "1220 Wien Weingartenallee 14/40",
+    "district": "1220",
+    "title": "Gerichtliche Versteigerungen",
+    "category": "Einfamilienhaus",
+    "propertyType": "独栋住宅",
+    "estimatedValue": 608000,
+    "minimumBid": 550000,
+    "area": 275.37,
+    "pricePerSqm": 2207.94,
+    "deposit": 60800,
+    "latitude": 48.2840901,
+    "longitude": 16.4998336,
+    "geocodeSource": "official",
+    "ownershipType": "Die ggst. Liegenschaft EZ 745 bestehend aus den GST 252/109 und 252/110, ist relativ eben gelegen, rechteckig ausgestaltet und gem. Grundbuch über eine Grundstücksfläche von insgesamt 388 m². Die Zufa",
+    "summary": "Die ggst. Liegenschaft EZ 745 bestehend aus den GST 252/109 und 252/110, ist relativ eben gelegen, rechteckig ausgestaltet und gem. Grundbuch über eine Grundstücksfläche von insgesamt 388 m². Die Zufa",
+    "riskTags": [],
+    "detailUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/alldoc/d5c0c6913aa06014c1258ecd0038f223!OpenDocument",
+    "pdfUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/e26d544ec15b73b5c1258ecd0038f234/$file/GA%201220%20Wien%2C%20Weingartenallee%2014-40_final.pdf",
+    "shortReportUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/e5d0a120b6140ff3c1258ecd0038f224",
+    "tenancyStatus": "vacant",
+    "tenancyText": "keine bekannt",
+    "firstSeenAt": "2026-12-14T15:33:15.734Z",
+    "nearestStation": {
+      "name": "Leopoldau",
+      "lines": [
+        "U1"
+      ],
+      "meters": 4450,
+      "minutes": 60,
+      "walk": true,
+      "at": [
+        48.28409,
+        16.49983
+      ]
+    }
+  },
+  {
+    "id": "wien-8e1c0e0e98e1",
+    "caseNumber": "20 E 50/24x",
+    "auctionDate": "2027-01-29",
+    "address": "1220 Wien Sebaldgasse",
+    "district": "1220",
+    "title": "Gerichtliche Versteigerungen",
+    "category": "Sonstiges",
+    "propertyType": "地皮",
+    "estimatedValue": 610000,
+    "minimumBid": 457500,
+    "area": 0,
+    "pricePerSqm": 0,
+    "deposit": 61000,
+    "latitude": 48.2593247,
+    "longitude": 16.4502739,
+    "geocodeSource": "official",
+    "ownershipType": "Die bewertungsgegenständliche Liegenschaft ist zum Zeitpunkt der Befundaufnahme \nmit einem Zaun eingefriedet. Dieser ist aber in einem Teilbereich, derart \nniedergetreten, dass ein Zutritt möglich ist",
+    "summary": "Die bewertungsgegenständliche Liegenschaft ist zum Zeitpunkt der Befundaufnahme \nmit einem Zaun eingefriedet. Dieser ist aber in einem Teilbereich, derart \nniedergetreten, dass ein Zutritt möglich ist",
+    "riskTags": [],
+    "detailUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/alldoc/8e1c0e0e98e1cce5c1258ecd003a103d!OpenDocument",
+    "pdfUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/d754dbe3336467dec1258ecd003a1041/$file/Gutachten%20Sebaldgasse_EF%20unterzeichnet.pdf",
+    "shortReportUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/9b5f65615faaea44c1258ecd003a103e",
+    "tenancyStatus": "unknown",
+    "tenancyText": "",
+    "firstSeenAt": "2026-12-14T15:33:15.734Z",
+    "nearestStation": {
+      "name": "Rennbahnweg",
+      "lines": [
+        "U1"
+      ],
+      "meters": 230,
+      "minutes": 3,
+      "walk": true,
+      "at": [
+        48.25932,
+        16.45027
+      ]
+    }
+  },
+  {
+    "id": "wien-0139718d248e",
+    "caseNumber": "9 E 8/26s",
+    "auctionDate": "2027-03-03",
+    "address": "1230 Wien Erlaaer Straße 99",
+    "district": "1230",
+    "title": "Gerichtliche Versteigerungen",
+    "category": "Mietshaus",
+    "propertyType": "出租楼",
+    "estimatedValue": 700000,
+    "minimumBid": 350000,
+    "area": 0,
+    "pricePerSqm": 0,
+    "deposit": 70000,
+    "latitude": 48.1505,
+    "longitude": 16.3189,
+    "geocodeSource": "approximate",
+    "ownershipType": "Wohnhaus aus 1909 mit drei Wohneinheiten, zwei davon augenscheinlich in Benützung. Lediglich ein Mietvertrag (Top 1) vorliegend. Gesamte Nutzfläche ca. 100 m². \nAufgrund des Errichtungsjahres und aufg",
+    "summary": "Wohnhaus aus 1909 mit drei Wohneinheiten, zwei davon augenscheinlich in Benützung. Lediglich ein Mietvertrag (Top 1) vorliegend. Gesamte Nutzfläche ca. 100 m². \nAufgrund des Errichtungsjahres und aufg",
+    "riskTags": [],
+    "detailUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/alldoc/0139718d248edd7dc1258ecd002c13bf!OpenDocument",
+    "pdfUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/a74fadfc6eec8182c1258ecd002c13c6/$file/GA%201230%20Erlaaer%20Str%2099_Geschw%C3%A4rzt_signiert.pdf",
+    "shortReportUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/e0be112afac2db22c1258ecd002c13c0",
+    "tenancyStatus": "limited",
+    "tenancyText": "",
+    "firstSeenAt": "2026-12-14T15:33:15.734Z",
+    "nearestStation": {
+      "name": "Alterlaa",
+      "lines": [
+        "U6"
+      ],
+      "meters": 280,
+      "minutes": 4,
+      "walk": true,
+      "at": [
+        48.1505,
+        16.3189
+      ]
+    }
+  },
+  {
+    "id": "wien-b8ac527d8412",
+    "caseNumber": "9 E 22/26z",
+    "auctionDate": "2027-03-03",
+    "address": "1230 Wien Carlbergergasse 12",
+    "district": "1230",
+    "title": "Gerichtliche Versteigerungen",
+    "category": "Eigentumswohnung",
+    "propertyType": "公寓",
+    "estimatedValue": 173000,
+    "minimumBid": 86500,
+    "area": 71.38,
+    "pricePerSqm": 2423.65,
+    "deposit": 17300,
+    "latitude": 48.1419901,
+    "longitude": 16.289606,
+    "geocodeSource": "official",
+    "ownershipType": "Lage im 2. Stock im Gebäude an der Carlbergergasse.\nErschießung über ein Stiegenhaus.\nZimmer, Küche, Vorraum, Bad, EV, Garderobe, Loggia.\n2-seitige Ausrichtung (Norden und Süden).\nGas-Einzelofen, E-Wa",
+    "summary": "Lage im 2. Stock im Gebäude an der Carlbergergasse.\nErschießung über ein Stiegenhaus.\nZimmer, Küche, Vorraum, Bad, EV, Garderobe, Loggia.\n2-seitige Ausrichtung (Norden und Süden).\nGas-Einzelofen, E-Wa",
+    "riskTags": [],
+    "detailUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/alldoc/b8ac527d8412c20fc1258ecd002f21fd!OpenDocument",
+    "pdfUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/1933a06f85196e2ac1258ecd002f2209/$file/GA%201230%20Carlbergerg%2012_KGA.pdf",
+    "shortReportUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/d561715a1eda1542c1258ecd002f21fe",
+    "tenancyStatus": "limited",
+    "tenancyText": "befristet vermietet Kaution nicht berücksichtigt",
+    "firstSeenAt": "2026-12-14T15:33:15.734Z",
+    "nearestStation": {
+      "name": "Erlaaer Straße",
+      "lines": [
+        "U6"
+      ],
+      "meters": 2180,
+      "minutes": 29,
+      "walk": true,
+      "at": [
+        48.14199,
+        16.28961
+      ]
+    }
   }
 ]
