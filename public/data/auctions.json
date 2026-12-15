@@ -9329,8 +9329,8 @@
     "area": 98.56,
     "pricePerSqm": 8979.3,
     "deposit": 88500,
-    "latitude": 48.2657929,
-    "longitude": 16.3244002,
+    "latitude": 48.2565432,
+    "longitude": 16.3404303,
     "geocodeSource": "official",
     "ownershipType": "ohne Zubehör",
     "summary": "ohne Zubehör",
@@ -9345,12 +9345,12 @@
       "lines": [
         "U4"
       ],
-      "meters": 4600,
-      "minutes": 61,
+      "meters": 2600,
+      "minutes": 35,
       "walk": true,
       "at": [
-        48.26579,
-        16.3244
+        48.25654,
+        16.34043
       ]
     },
     "firstSeenAt": "2026-11-10T08:19:50.811Z"
@@ -9369,8 +9369,8 @@
     "area": 241.49,
     "pricePerSqm": 8116.28,
     "deposit": 196000,
-    "latitude": 48.2657929,
-    "longitude": 16.3244002,
+    "latitude": 48.2565432,
+    "longitude": 16.3404303,
     "geocodeSource": "official",
     "ownershipType": "Wohnung Top 1.06 befindet sich im 2. und 3. OG bestehend aus:\nVorraum, 3 Zimmer, 3 Bad u WC, Schrankraum, Wirtschaftsraum, Wohnzimmer, Wohnküche, Terrassenflächen",
     "summary": "Wohnung Top 1.06 befindet sich im 2. und 3. OG bestehend aus:\nVorraum, 3 Zimmer, 3 Bad u WC, Schrankraum, Wirtschaftsraum, Wohnzimmer, Wohnküche, Terrassenflächen",
@@ -9385,12 +9385,12 @@
       "lines": [
         "U4"
       ],
-      "meters": 4600,
-      "minutes": 61,
+      "meters": 2600,
+      "minutes": 35,
       "walk": true,
       "at": [
-        48.26579,
-        16.3244
+        48.25654,
+        16.34043
       ]
     },
     "firstSeenAt": "2026-11-10T08:19:50.811Z"
@@ -9409,8 +9409,8 @@
     "area": 214.82,
     "pricePerSqm": 8053.25,
     "deposit": 173000,
-    "latitude": 48.2657929,
-    "longitude": 16.3244002,
+    "latitude": 48.2565432,
+    "longitude": 16.3404303,
     "geocodeSource": "official",
     "ownershipType": "Wohnung befindet sich im EG, bestehend aus Vorraum, 4 Zimmer, 3 Bäder, Saune, WC, Abstellraum, Galerie und Wohnküche, Terrasse und Garten",
     "summary": "Wohnung befindet sich im EG, bestehend aus Vorraum, 4 Zimmer, 3 Bäder, Saune, WC, Abstellraum, Galerie und Wohnküche, Terrasse und Garten",
@@ -9425,12 +9425,12 @@
       "lines": [
         "U4"
       ],
-      "meters": 4600,
-      "minutes": 61,
+      "meters": 2600,
+      "minutes": 35,
       "walk": true,
       "at": [
-        48.26579,
-        16.3244
+        48.25654,
+        16.34043
       ]
     },
     "firstSeenAt": "2026-11-10T08:19:50.811Z"
@@ -9529,8 +9529,8 @@
     "area": 0,
     "pricePerSqm": 0,
     "deposit": 3000,
-    "latitude": 48.2657929,
-    "longitude": 16.3244002,
+    "latitude": 48.2565432,
+    "longitude": 16.3404303,
     "geocodeSource": "official",
     "ownershipType": "",
     "summary": "",
@@ -9545,12 +9545,12 @@
       "lines": [
         "U4"
       ],
-      "meters": 4600,
-      "minutes": 61,
+      "meters": 2600,
+      "minutes": 35,
       "walk": true,
       "at": [
-        48.26579,
-        16.3244
+        48.25654,
+        16.34043
       ]
     },
     "firstSeenAt": "2026-11-10T08:19:50.811Z"
@@ -9569,8 +9569,8 @@
     "area": 0,
     "pricePerSqm": 0,
     "deposit": 3000,
-    "latitude": 48.2657929,
-    "longitude": 16.3244002,
+    "latitude": 48.2565432,
+    "longitude": 16.3404303,
     "geocodeSource": "official",
     "ownershipType": "",
     "summary": "",
@@ -9585,12 +9585,12 @@
       "lines": [
         "U4"
       ],
-      "meters": 4600,
-      "minutes": 61,
+      "meters": 2600,
+      "minutes": 35,
       "walk": true,
       "at": [
-        48.26579,
-        16.3244
+        48.25654,
+        16.34043
       ]
     },
     "firstSeenAt": "2026-11-10T08:19:50.811Z"
@@ -9609,8 +9609,8 @@
     "area": 0,
     "pricePerSqm": 0,
     "deposit": 3000,
-    "latitude": 48.2657929,
-    "longitude": 16.3244002,
+    "latitude": 48.2565432,
+    "longitude": 16.3404303,
     "geocodeSource": "official",
     "ownershipType": "",
     "summary": "",
@@ -9625,12 +9625,12 @@
       "lines": [
         "U4"
       ],
-      "meters": 4600,
-      "minutes": 61,
+      "meters": 2600,
+      "minutes": 35,
       "walk": true,
       "at": [
-        48.26579,
-        16.3244
+        48.25654,
+        16.34043
       ]
     },
     "firstSeenAt": "2026-11-10T08:19:50.811Z"
@@ -9649,8 +9649,8 @@
     "area": 0,
     "pricePerSqm": 0,
     "deposit": 3000,
-    "latitude": 48.2657929,
-    "longitude": 16.3244002,
+    "latitude": 48.2565432,
+    "longitude": 16.3404303,
     "geocodeSource": "official",
     "ownershipType": "",
     "summary": "",
@@ -9665,12 +9665,12 @@
       "lines": [
         "U4"
       ],
-      "meters": 4600,
-      "minutes": 61,
+      "meters": 2600,
+      "minutes": 35,
       "walk": true,
       "at": [
-        48.26579,
-        16.3244
+        48.25654,
+        16.34043
       ]
     },
     "firstSeenAt": "2026-11-10T08:19:50.811Z"
@@ -9689,8 +9689,8 @@
     "area": 0,
     "pricePerSqm": 0,
     "deposit": 3150,
-    "latitude": 48.2657929,
-    "longitude": 16.3244002,
+    "latitude": 48.2565432,
+    "longitude": 16.3404303,
     "geocodeSource": "official",
     "ownershipType": "",
     "summary": "",
@@ -9705,12 +9705,12 @@
       "lines": [
         "U4"
       ],
-      "meters": 4600,
-      "minutes": 61,
+      "meters": 2600,
+      "minutes": 35,
       "walk": true,
       "at": [
-        48.26579,
-        16.3244
+        48.25654,
+        16.34043
       ]
     },
     "firstSeenAt": "2026-11-10T08:19:50.811Z"
@@ -9729,8 +9729,8 @@
     "area": 0,
     "pricePerSqm": 0,
     "deposit": 3000,
-    "latitude": 48.2657929,
-    "longitude": 16.3244002,
+    "latitude": 48.2565432,
+    "longitude": 16.3404303,
     "geocodeSource": "official",
     "ownershipType": "",
     "summary": "",
@@ -9745,12 +9745,12 @@
       "lines": [
         "U4"
       ],
-      "meters": 4600,
-      "minutes": 61,
+      "meters": 2600,
+      "minutes": 35,
       "walk": true,
       "at": [
-        48.26579,
-        16.3244
+        48.25654,
+        16.34043
       ]
     },
     "firstSeenAt": "2026-11-10T08:19:50.811Z"
@@ -9769,8 +9769,8 @@
     "area": 0,
     "pricePerSqm": 0,
     "deposit": 3150,
-    "latitude": 48.2657929,
-    "longitude": 16.3244002,
+    "latitude": 48.2565432,
+    "longitude": 16.3404303,
     "geocodeSource": "official",
     "ownershipType": "",
     "summary": "",
@@ -9785,12 +9785,12 @@
       "lines": [
         "U4"
       ],
-      "meters": 4600,
-      "minutes": 61,
+      "meters": 2600,
+      "minutes": 35,
       "walk": true,
       "at": [
-        48.26579,
-        16.3244
+        48.25654,
+        16.34043
       ]
     },
     "firstSeenAt": "2026-11-10T08:19:50.811Z"
@@ -11068,7 +11068,6 @@
     "shortReportUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/ce0f9ec01ccec995c1258ecd00397592",
     "tenancyStatus": "unknown",
     "tenancyText": "nur für Werbewände",
-    "firstSeenAt": "2026-12-14T15:33:15.734Z",
     "nearestStation": {
       "name": "Alte Donau",
       "lines": [
@@ -11081,7 +11080,8 @@
         48.23673,
         16.42236
       ]
-    }
+    },
+    "firstSeenAt": "2026-12-14T15:33:15.734Z"
   },
   {
     "id": "wien-7ee043cc7a56",
@@ -11108,7 +11108,6 @@
     "shortReportUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/6ffbd2464b3dda9cc1258ecd00385a90",
     "tenancyStatus": "vacant",
     "tenancyText": "Die Einheit wird eigengenutzt. Über etwaige Bestands- und Nutzungsrechte liegen keine Informationen vor.",
-    "firstSeenAt": "2026-12-14T15:33:15.734Z",
     "nearestStation": {
       "name": "Aspernstraße",
       "lines": [
@@ -11121,7 +11120,8 @@
         48.21831,
         16.4801
       ]
-    }
+    },
+    "firstSeenAt": "2026-12-14T15:33:15.734Z"
   },
   {
     "id": "wien-d5c0c6913aa0",
@@ -11148,7 +11148,6 @@
     "shortReportUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/e5d0a120b6140ff3c1258ecd0038f224",
     "tenancyStatus": "vacant",
     "tenancyText": "keine bekannt",
-    "firstSeenAt": "2026-12-14T15:33:15.734Z",
     "nearestStation": {
       "name": "Leopoldau",
       "lines": [
@@ -11161,7 +11160,8 @@
         48.28409,
         16.49983
       ]
-    }
+    },
+    "firstSeenAt": "2026-12-14T15:33:15.734Z"
   },
   {
     "id": "wien-8e1c0e0e98e1",
@@ -11188,7 +11188,6 @@
     "shortReportUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/9b5f65615faaea44c1258ecd003a103e",
     "tenancyStatus": "unknown",
     "tenancyText": "",
-    "firstSeenAt": "2026-12-14T15:33:15.734Z",
     "nearestStation": {
       "name": "Rennbahnweg",
       "lines": [
@@ -11201,7 +11200,8 @@
         48.25932,
         16.45027
       ]
-    }
+    },
+    "firstSeenAt": "2026-12-14T15:33:15.734Z"
   },
   {
     "id": "wien-0139718d248e",
@@ -11217,9 +11217,9 @@
     "area": 0,
     "pricePerSqm": 0,
     "deposit": 70000,
-    "latitude": 48.1505,
-    "longitude": 16.3189,
-    "geocodeSource": "approximate",
+    "latitude": 48.1440233,
+    "longitude": 16.3095398,
+    "geocodeSource": "official",
     "ownershipType": "Wohnhaus aus 1909 mit drei Wohneinheiten, zwei davon augenscheinlich in Benützung. Lediglich ein Mietvertrag (Top 1) vorliegend. Gesamte Nutzfläche ca. 100 m². \nAufgrund des Errichtungsjahres und aufg",
     "summary": "Wohnhaus aus 1909 mit drei Wohneinheiten, zwei davon augenscheinlich in Benützung. Lediglich ein Mietvertrag (Top 1) vorliegend. Gesamte Nutzfläche ca. 100 m². \nAufgrund des Errichtungsjahres und aufg",
     "riskTags": [],
@@ -11228,20 +11228,20 @@
     "shortReportUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/e0be112afac2db22c1258ecd002c13c0",
     "tenancyStatus": "limited",
     "tenancyText": "",
-    "firstSeenAt": "2026-12-14T15:33:15.734Z",
     "nearestStation": {
-      "name": "Alterlaa",
+      "name": "Erlaaer Straße",
       "lines": [
         "U6"
       ],
-      "meters": 280,
-      "minutes": 4,
+      "meters": 610,
+      "minutes": 8,
       "walk": true,
       "at": [
-        48.1505,
-        16.3189
+        48.14402,
+        16.30954
       ]
-    }
+    },
+    "firstSeenAt": "2026-12-14T15:33:15.734Z"
   },
   {
     "id": "wien-b8ac527d8412",
@@ -11268,7 +11268,6 @@
     "shortReportUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/d561715a1eda1542c1258ecd002f21fe",
     "tenancyStatus": "limited",
     "tenancyText": "befristet vermietet Kaution nicht berücksichtigt",
-    "firstSeenAt": "2026-12-14T15:33:15.734Z",
     "nearestStation": {
       "name": "Erlaaer Straße",
       "lines": [
@@ -11281,6 +11280,7 @@
         48.14199,
         16.28961
       ]
-    }
+    },
+    "firstSeenAt": "2026-12-14T15:33:15.734Z"
   }
 ]
