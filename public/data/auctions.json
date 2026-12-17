@@ -7552,8 +7552,8 @@
     "area": 1666.72,
     "pricePerSqm": 490.18,
     "deposit": 81700,
-    "latitude": 48.1808207,
-    "longitude": 16.3298393,
+    "latitude": 48.1807949,
+    "longitude": 16.3298736,
     "geocodeSource": "official",
     "ownershipType": "Das Wohnungseigentumsobjekt verteilt sich auf das Erd- und 1. Obergeschoss eines in den Jahren um 1986-1990 errichteten Wohn- und Geschäftshauses, bestehend aus 2 Kellergeschossen, Erd-, 1. - 5. Ober-",
     "summary": "1 号楼梯 Geschäft 4，1986–1990 年建住商楼的底层和 1 楼商铺，户内楼梯和电梯，共 1,666.72㎡（卖场约 1,498㎡、辅助 169㎡），带院侧露台，状况中等至部分需翻修。现由服装零售租户经营，报告称依判决无限期出租，主租金 €7,500/月（€4.50/㎡），无指数调整；但另处称无有效租约。租户提出瑕疵、减租和赔偿主张。收益法资本化率 3%，算得 €1,816,879，扣翻修 €600/㎡（约 €100 万）。楼内计划修露台、外墙石板和电气；一段 20.32㎡ 走廊归属未明。",
@@ -7578,8 +7578,8 @@
       "minutes": 2,
       "walk": true,
       "at": [
-        48.18082,
-        16.32984
+        48.18079,
+        16.32987
       ]
     },
     "summarizedAt": "2026-11-07T12:22:18.222Z",
@@ -10413,8 +10413,8 @@
     "area": 108,
     "pricePerSqm": 11018.52,
     "deposit": 119000,
-    "latitude": 48.2012215,
-    "longitude": 16.3670145,
+    "latitude": 48.2011376,
+    "longitude": 16.3669336,
     "geocodeSource": "official",
     "ownershipType": "Das Gebäude wurde als Zinshaus „Nibelungenhof“ im Jahre 1870/71 in Massivbauweise von den Architekten Johann Romano von Ringe und August Schwendenwein im Zuge der Ringstraßenverbauung mit repräsentati",
     "summary": "Das Gebäude wurde als Zinshaus „Nibelungenhof“ im Jahre 1870/71 in Massivbauweise von den Architekten Johann Romano von Ringe und August Schwendenwein im Zuge der Ringstraßenverbauung mit repräsentati",
@@ -10431,12 +10431,12 @@
         "U2",
         "U4"
       ],
-      "meters": 290,
+      "meters": 300,
       "minutes": 4,
       "walk": true,
       "at": [
-        48.20122,
-        16.36701
+        48.20114,
+        16.36693
       ]
     },
     "firstSeenAt": "2026-11-25T09:49:34.710Z"
@@ -11057,8 +11057,8 @@
     "area": 0,
     "pricePerSqm": 0,
     "deposit": 89400,
-    "latitude": 48.236727,
-    "longitude": 16.4223574,
+    "latitude": 48.2351845,
+    "longitude": 16.4206229,
     "geocodeSource": "official",
     "ownershipType": "Im gegenständlichen Fall handelt es sich um eine quasi unbebaute Liegenschaft, welche von nahezu allen Seiten von mehrgeschossigen Gebäuden (Obelixturm, SEG Apartment Tower, etc.) umschlossen ist, was",
     "summary": "Im gegenständlichen Fall handelt es sich um eine quasi unbebaute Liegenschaft, welche von nahezu allen Seiten von mehrgeschossigen Gebäuden (Obelixturm, SEG Apartment Tower, etc.) umschlossen ist, was",
@@ -11069,16 +11069,16 @@
     "tenancyStatus": "unknown",
     "tenancyText": "nur für Werbewände",
     "nearestStation": {
-      "name": "Alte Donau",
+      "name": "Kaisermühlen - VIC",
       "lines": [
         "U1"
       ],
-      "meters": 390,
-      "minutes": 5,
+      "meters": 510,
+      "minutes": 7,
       "walk": true,
       "at": [
-        48.23673,
-        16.42236
+        48.23518,
+        16.42062
       ]
     },
     "firstSeenAt": "2026-12-14T15:33:15.734Z"
@@ -11282,5 +11282,85 @@
       ]
     },
     "firstSeenAt": "2026-12-14T15:33:15.734Z"
+  },
+  {
+    "id": "wien-91e9f1c15acf",
+    "caseNumber": "24 E 58/26i",
+    "auctionDate": "2027-01-22",
+    "address": "1140 Wien Mauerbachstraße 101",
+    "district": "1140",
+    "title": "Gerichtliche Versteigerungen",
+    "category": "Einfamilienhaus",
+    "propertyType": "独栋住宅",
+    "estimatedValue": 0,
+    "minimumBid": 350000,
+    "area": 0,
+    "pricePerSqm": 0,
+    "deposit": 35000,
+    "latitude": 48.2279245,
+    "longitude": 16.2047457,
+    "geocodeSource": "official",
+    "ownershipType": "Von den Parteien zur Verfügung gestellte Informationen:\nZur Versteigerung am Freitag, dem 22.01.2027 um 9 Uhr, Bezirksgericht Fünfhaus,\n1150 Wien, Gasgasse 1-7 gelangt dieses 500m² große Grundstück in",
+    "summary": "Von den Parteien zur Verfügung gestellte Informationen:\nZur Versteigerung am Freitag, dem 22.01.2027 um 9 Uhr, Bezirksgericht Fünfhaus,\n1150 Wien, Gasgasse 1-7 gelangt dieses 500m² große Grundstück in",
+    "riskTags": [],
+    "detailUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/alldoc/91e9f1c15acf7a5dc1258ecf004391be!OpenDocument",
+    "pdfUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/02fc5467021a3ddec1258ecf004391bf/$file/013%20024%20E%2058-26%20i%20-%20Unterlagen.pdf",
+    "shortReportUrl": "",
+    "tenancyStatus": "unknown",
+    "tenancyText": "",
+    "firstSeenAt": "2026-12-17T07:04:26.200Z",
+    "nearestStation": {
+      "name": "Hütteldorf",
+      "lines": [
+        "U4"
+      ],
+      "meters": 6120,
+      "minutes": 82,
+      "walk": true,
+      "at": [
+        48.22792,
+        16.20475
+      ]
+    }
+  },
+  {
+    "id": "wien-f0b8d1be1783",
+    "caseNumber": "13 E 3/26i",
+    "auctionDate": "2027-02-16",
+    "address": "1100 Wien Rotenhofgasse 50",
+    "district": "1100",
+    "title": "Gerichtliche Versteigerungen",
+    "category": "Wohnungseigentumsobjekt",
+    "propertyType": "公寓",
+    "estimatedValue": 263000,
+    "minimumBid": 131500,
+    "area": 94.95,
+    "pricePerSqm": 2769.88,
+    "deposit": 26300,
+    "latitude": 48.1746682,
+    "longitude": 16.3673348,
+    "geocodeSource": "official",
+    "ownershipType": "Die Liegenschaft liegt in einer Mittelparzelle. Das Niveau ist nahezu eben und die Grundstücksform\nist annähernd rechteckig. Als Gesamtgröße ist gemäß dem Grundbuchstand eine Fläche von\n420 m2 angegeb",
+    "summary": "Die Liegenschaft liegt in einer Mittelparzelle. Das Niveau ist nahezu eben und die Grundstücksform\nist annähernd rechteckig. Als Gesamtgröße ist gemäß dem Grundbuchstand eine Fläche von\n420 m2 angegeb",
+    "riskTags": [],
+    "detailUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/alldoc/f0b8d1be1783dd42c1258ecf004fecd3!OpenDocument",
+    "pdfUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/c05c0918999e6a5dc1258ecf004fecd7/$file/GA_Rotenhofg50_T21.pdf",
+    "shortReportUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/84dc4417d9db8e70c1258ecf004fecd4",
+    "tenancyStatus": "rented",
+    "tenancyText": "vermietet - siehe Langgutachten!",
+    "firstSeenAt": "2026-12-17T07:04:26.200Z",
+    "nearestStation": {
+      "name": "Reumannplatz",
+      "lines": [
+        "U1"
+      ],
+      "meters": 950,
+      "minutes": 13,
+      "walk": true,
+      "at": [
+        48.17467,
+        16.36733
+      ]
+    }
   }
 ]
