@@ -8691,8 +8691,8 @@
     "area": 221.52,
     "pricePerSqm": 609.43,
     "deposit": 13500,
-    "latitude": 48.2106756,
-    "longitude": 16.3307587,
+    "latitude": 48.2105549,
+    "longitude": 16.3306764,
     "geocodeSource": "official",
     "ownershipType": "Lager mit Rohdachboden",
     "summary": "实为 23/845 份额：地下 Lager 11.18㎡（现作婴儿车和单车间）、未改建阁楼 258.19㎡及 3 个储物间；221.52㎡ 是规划面积。改建许可已于 2024-10-11 失效，需重新报建并加电梯。屋架部分受损。残值法（售价 €6,000/㎡、造价 €3,700/㎡）估值 €135,000（约 €523/㎡ 阁楼）。2021 年购入价 €237,000，合同含开工和完工期限。土地册有 §27 WEG 诉讼注记。",
@@ -8712,12 +8712,12 @@
       "lines": [
         "U6"
       ],
-      "meters": 800,
+      "meters": 810,
       "minutes": 11,
       "walk": true,
       "at": [
-        48.21068,
-        16.33076
+        48.21055,
+        16.33068
       ]
     },
     "summarizedAt": "2026-11-07T12:22:18.222Z",
@@ -11057,8 +11057,8 @@
     "area": 0,
     "pricePerSqm": 0,
     "deposit": 89400,
-    "latitude": 48.2351845,
-    "longitude": 16.4206229,
+    "latitude": 48.236727,
+    "longitude": 16.4223574,
     "geocodeSource": "official",
     "ownershipType": "Im gegenständlichen Fall handelt es sich um eine quasi unbebaute Liegenschaft, welche von nahezu allen Seiten von mehrgeschossigen Gebäuden (Obelixturm, SEG Apartment Tower, etc.) umschlossen ist, was",
     "summary": "Im gegenständlichen Fall handelt es sich um eine quasi unbebaute Liegenschaft, welche von nahezu allen Seiten von mehrgeschossigen Gebäuden (Obelixturm, SEG Apartment Tower, etc.) umschlossen ist, was",
@@ -11069,16 +11069,16 @@
     "tenancyStatus": "unknown",
     "tenancyText": "nur für Werbewände",
     "nearestStation": {
-      "name": "Kaisermühlen - VIC",
+      "name": "Alte Donau",
       "lines": [
         "U1"
       ],
-      "meters": 510,
-      "minutes": 7,
+      "meters": 390,
+      "minutes": 5,
       "walk": true,
       "at": [
-        48.23518,
-        16.42062
+        48.23673,
+        16.42236
       ]
     },
     "firstSeenAt": "2026-12-14T15:33:15.734Z"
@@ -11388,7 +11388,6 @@
     "shortReportUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/837f745425a8c187c1258ed100563f9e",
     "tenancyStatus": "rented",
     "tenancyText": "",
-    "firstSeenAt": "2026-12-19T06:05:08.776Z",
     "nearestStation": {
       "name": "Hütteldorfer Straße",
       "lines": [
@@ -11401,6 +11400,7 @@
         48.19863,
         16.31442
       ]
-    }
+    },
+    "firstSeenAt": "2026-12-19T06:05:08.776Z"
   }
 ]
