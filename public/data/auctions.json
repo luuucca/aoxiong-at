@@ -8691,8 +8691,8 @@
     "area": 221.52,
     "pricePerSqm": 609.43,
     "deposit": 13500,
-    "latitude": 48.2106756,
-    "longitude": 16.3307587,
+    "latitude": 48.2105549,
+    "longitude": 16.3306764,
     "geocodeSource": "official",
     "ownershipType": "Lager mit Rohdachboden",
     "summary": "实为 23/845 份额：地下 Lager 11.18㎡（现作婴儿车和单车间）、未改建阁楼 258.19㎡及 3 个储物间；221.52㎡ 是规划面积。改建许可已于 2024-10-11 失效，需重新报建并加电梯。屋架部分受损。残值法（售价 €6,000/㎡、造价 €3,700/㎡）估值 €135,000（约 €523/㎡ 阁楼）。2021 年购入价 €237,000，合同含开工和完工期限。土地册有 §27 WEG 诉讼注记。",
@@ -8712,12 +8712,12 @@
       "lines": [
         "U6"
       ],
-      "meters": 800,
+      "meters": 810,
       "minutes": 11,
       "walk": true,
       "at": [
-        48.21068,
-        16.33076
+        48.21055,
+        16.33068
       ]
     },
     "summarizedAt": "2026-11-07T12:22:18.222Z",
@@ -11402,5 +11402,127 @@
       ]
     },
     "firstSeenAt": "2026-12-19T06:05:08.776Z"
+  },
+  {
+    "id": "wien-da9268bf2e61",
+    "caseNumber": "39 E 58/25y",
+    "auctionDate": "2027-01-26",
+    "address": "1150 Wien Ortnergasse 7",
+    "district": "1150",
+    "title": "Gerichtliche Versteigerungen",
+    "category": "Wohnungseigentumsobjekt",
+    "propertyType": "公寓",
+    "estimatedValue": 66700,
+    "minimumBid": 33350,
+    "area": 125.49,
+    "pricePerSqm": 531.52,
+    "deposit": 6670,
+    "latitude": 48.1855537,
+    "longitude": 16.331006,
+    "geocodeSource": "official",
+    "ownershipType": "Das Wohnhaus im 15. Wiener Gemeindebezirk wurde zu Beginn des 20.Jahrhunderts errichtet, seit Errichtung des Wohnhauses erfolgten diverse Wohnungsumbauten. Der Dachgeschossausbau, ein Lifteinbau, Balk",
+    "summary": "Das Wohnhaus im 15. Wiener Gemeindebezirk wurde zu Beginn des 20.Jahrhunderts errichtet, seit Errichtung des Wohnhauses erfolgten diverse Wohnungsumbauten. Der Dachgeschossausbau, ein Lifteinbau, Balk",
+    "riskTags": [],
+    "detailUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/alldoc/da9268bf2e617a51c1258ed40026dbab!OpenDocument",
+    "pdfUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/42a8805f3a195a3ec1258ed40026dbb1/$file/GZ-26003-1150_Ortnergasse7-a.pdf",
+    "shortReportUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/b7862c407537d57dc1258ed40026dbac",
+    "tenancyStatus": "vacant",
+    "tenancyText": "",
+    "firstSeenAt": "2026-12-22T07:31:41.611Z",
+    "nearestStation": {
+      "name": "Längenfeldgasse",
+      "lines": [
+        "U4",
+        "U6"
+      ],
+      "meters": 400,
+      "minutes": 5,
+      "walk": true,
+      "at": [
+        48.18555,
+        16.33101
+      ]
+    }
+  },
+  {
+    "id": "wien-68cba0cca628",
+    "caseNumber": "39 E 58/25y",
+    "auctionDate": "2027-01-26",
+    "address": "1150 Wien Ortnergasse 7",
+    "district": "1150",
+    "title": "Gerichtliche Versteigerungen",
+    "category": "Eigentumswohnung",
+    "propertyType": "公寓",
+    "estimatedValue": 167000,
+    "minimumBid": 83500,
+    "area": 73.46,
+    "pricePerSqm": 2273.35,
+    "deposit": 16700,
+    "latitude": 48.1855537,
+    "longitude": 16.331006,
+    "geocodeSource": "official",
+    "ownershipType": "Das Wohnhaus im 15. Wiener Gemeindebezirk wurde zu Beginn des 20.Jahrhunderts errichtet, seit Errichtung des Wohnhauses erfolgten diverse Wohnungsumbauten. Der Dachgeschossausbau, ein Lifteinbau, Balk",
+    "summary": "Das Wohnhaus im 15. Wiener Gemeindebezirk wurde zu Beginn des 20.Jahrhunderts errichtet, seit Errichtung des Wohnhauses erfolgten diverse Wohnungsumbauten. Der Dachgeschossausbau, ein Lifteinbau, Balk",
+    "riskTags": [],
+    "detailUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/alldoc/68cba0cca6282ccac1258ed4002715b8!OpenDocument",
+    "pdfUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/42a8805f3a195a3ec1258ed40026dbb1/$file/GZ-26003-1150_Ortnergasse7-a.pdf",
+    "shortReportUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/012f4eb16aaa8262c1258ed4002715b9",
+    "tenancyStatus": "vacant",
+    "tenancyText": "",
+    "firstSeenAt": "2026-12-22T07:31:41.611Z",
+    "nearestStation": {
+      "name": "Längenfeldgasse",
+      "lines": [
+        "U4",
+        "U6"
+      ],
+      "meters": 400,
+      "minutes": 5,
+      "walk": true,
+      "at": [
+        48.18555,
+        16.33101
+      ]
+    }
+  },
+  {
+    "id": "wien-c93e88f366c9",
+    "caseNumber": "4 E 33/25m",
+    "auctionDate": "2027-03-10",
+    "address": "1130 Wien Stranzenberggasse 7A, 7B",
+    "district": "1130",
+    "title": "Gerichtliche Versteigerungen",
+    "category": "Eigentumswohnung",
+    "propertyType": "公寓",
+    "estimatedValue": 303000,
+    "minimumBid": 151500,
+    "area": 51.04,
+    "pricePerSqm": 5936.52,
+    "deposit": 30300,
+    "latitude": 48.172456,
+    "longitude": 16.2973915,
+    "geocodeSource": "official",
+    "ownershipType": "Die ggst. Liegenschaft EZ 1292 besteht aus den GST 358/68, 358/70, 358/92, 358/93, 358/94 und 358/95, ist polygonal ausgestaltet und in leichter Südwesthanglage gelegen. Gem. Grund-buch verfügt die Li",
+    "summary": "Die ggst. Liegenschaft EZ 1292 besteht aus den GST 358/68, 358/70, 358/92, 358/93, 358/94 und 358/95, ist polygonal ausgestaltet und in leichter Südwesthanglage gelegen. Gem. Grund-buch verfügt die Li",
+    "riskTags": [],
+    "detailUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/alldoc/c93e88f366c93944c1258ed4002bddbf!OpenDocument",
+    "pdfUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/9139f796fc9405e9c1258ed4002bddcc/$file/GA%201130%20Wien%2C%20Stranzenberggasse%207B_final.pdf",
+    "shortReportUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/49dbb7d405a8445dc1258ed4002bddc0",
+    "tenancyStatus": "vacant",
+    "tenancyText": "keine",
+    "firstSeenAt": "2026-12-22T07:31:41.611Z",
+    "nearestStation": {
+      "name": "Hietzing",
+      "lines": [
+        "U4"
+      ],
+      "meters": 2290,
+      "minutes": 31,
+      "walk": true,
+      "at": [
+        48.17246,
+        16.29739
+      ]
+    }
   }
 ]
