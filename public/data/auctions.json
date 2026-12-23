@@ -8866,8 +8866,8 @@
     "area": 922.04,
     "pricePerSqm": 369.83,
     "deposit": 34100,
-    "latitude": 48.2004657,
-    "longitude": 16.3446478,
+    "latitude": 48.2004616,
+    "longitude": 16.3445256,
     "geocodeSource": "official",
     "ownershipType": "Wohnungseigentumsobjekt an Tankstelle in 1070 Wien, Seidengasse 12 ident mit Zieglergasse 27;\n---\nsiebengeschoßige Wohnhausanlage aus Bj 1966 mit ausgebautem Dachgeschoss, bestehend aus drei Stiegen d",
     "summary": "1966 年住宅楼底层的加油站与轮胎仓库 Top 1a，已打通，合并估值，共 922.04㎡，状况简单实用。2022 年 3 月起无限期整体出租，可转租，净主租金 €1,200，指数调整后约 €1,365/月（约 €1.48/㎡），但提供的租约双方均未签字。收益法约 €41.3 万，因垃圾房归属、实际面积和强制车位不清扣 15%，再扣押金，估值约 €34.1 万。两单元月费合计约 €2,536。经营涉及危险品，污染未排除但无迹象。",
@@ -8892,8 +8892,8 @@
       "minutes": 6,
       "walk": true,
       "at": [
-        48.20047,
-        16.34465
+        48.20046,
+        16.34453
       ]
     },
     "summarizedAt": "2026-11-07T12:22:18.222Z",
@@ -10413,8 +10413,8 @@
     "area": 108,
     "pricePerSqm": 11018.52,
     "deposit": 119000,
-    "latitude": 48.2011376,
-    "longitude": 16.3669336,
+    "latitude": 48.2012215,
+    "longitude": 16.3670145,
     "geocodeSource": "official",
     "ownershipType": "Das Gebäude wurde als Zinshaus „Nibelungenhof“ im Jahre 1870/71 in Massivbauweise von den Architekten Johann Romano von Ringe und August Schwendenwein im Zuge der Ringstraßenverbauung mit repräsentati",
     "summary": "Das Gebäude wurde als Zinshaus „Nibelungenhof“ im Jahre 1870/71 in Massivbauweise von den Architekten Johann Romano von Ringe und August Schwendenwein im Zuge der Ringstraßenverbauung mit repräsentati",
@@ -10431,12 +10431,12 @@
         "U2",
         "U4"
       ],
-      "meters": 300,
+      "meters": 290,
       "minutes": 4,
       "walk": true,
       "at": [
-        48.20114,
-        16.36693
+        48.20122,
+        16.36701
       ]
     },
     "firstSeenAt": "2026-11-25T09:49:34.710Z"
@@ -11428,7 +11428,6 @@
     "shortReportUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/b7862c407537d57dc1258ed40026dbac",
     "tenancyStatus": "vacant",
     "tenancyText": "",
-    "firstSeenAt": "2026-12-22T07:31:41.611Z",
     "nearestStation": {
       "name": "Längenfeldgasse",
       "lines": [
@@ -11442,7 +11441,8 @@
         48.18555,
         16.33101
       ]
-    }
+    },
+    "firstSeenAt": "2026-12-22T07:31:41.611Z"
   },
   {
     "id": "wien-68cba0cca628",
@@ -11469,7 +11469,6 @@
     "shortReportUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/012f4eb16aaa8262c1258ed4002715b9",
     "tenancyStatus": "vacant",
     "tenancyText": "",
-    "firstSeenAt": "2026-12-22T07:31:41.611Z",
     "nearestStation": {
       "name": "Längenfeldgasse",
       "lines": [
@@ -11483,7 +11482,8 @@
         48.18555,
         16.33101
       ]
-    }
+    },
+    "firstSeenAt": "2026-12-22T07:31:41.611Z"
   },
   {
     "id": "wien-c93e88f366c9",
@@ -11510,7 +11510,6 @@
     "shortReportUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/49dbb7d405a8445dc1258ed4002bddc0",
     "tenancyStatus": "vacant",
     "tenancyText": "keine",
-    "firstSeenAt": "2026-12-22T07:31:41.611Z",
     "nearestStation": {
       "name": "Hietzing",
       "lines": [
@@ -11522,6 +11521,47 @@
       "at": [
         48.17246,
         16.29739
+      ]
+    },
+    "firstSeenAt": "2026-12-22T07:31:41.611Z"
+  },
+  {
+    "id": "wien-661644c15f6d",
+    "caseNumber": "19 E 735/25p",
+    "auctionDate": "2027-02-05",
+    "address": "1160 Wien Thaliastraße 21",
+    "district": "1160",
+    "title": "Gerichtliche Versteigerungen",
+    "category": "Mietshaus",
+    "propertyType": "出租楼",
+    "estimatedValue": 1430000,
+    "minimumBid": 715000,
+    "area": 659.39,
+    "pricePerSqm": 2168.67,
+    "deposit": 143000,
+    "latitude": 48.2090468,
+    "longitude": 16.3346883,
+    "geocodeSource": "official",
+    "ownershipType": "Auf der bewertungsgegenständlichen Liegenschaft wurden um das Jahr 1872 ein dreigeschossiger Straßentrakt (Stiege 1) und um das Jahr 1898 ein viergeschossiger Hoftrakt (Stiege 2) errichtet. Sowohl die",
+    "summary": "Auf der bewertungsgegenständlichen Liegenschaft wurden um das Jahr 1872 ein dreigeschossiger Straßentrakt (Stiege 1) und um das Jahr 1898 ein viergeschossiger Hoftrakt (Stiege 2) errichtet. Sowohl die",
+    "riskTags": [],
+    "detailUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/alldoc/661644c15f6d5701c1258ed50036279a!OpenDocument",
+    "pdfUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/22d1cf7baf255f2bc1258ed50036279c/$file/GA_Thaliastra%C3%9Fe%2021kom.pdf",
+    "shortReportUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/2f5fe28367c0c812c1258ed50036279b",
+    "tenancyStatus": "vacant",
+    "tenancyText": "",
+    "firstSeenAt": "2026-12-23T07:04:09.513Z",
+    "nearestStation": {
+      "name": "Thaliastraße",
+      "lines": [
+        "U6"
+      ],
+      "meters": 590,
+      "minutes": 8,
+      "walk": true,
+      "at": [
+        48.20905,
+        16.33469
       ]
     }
   }
