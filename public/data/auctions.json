@@ -11539,8 +11539,8 @@
     "area": 659.39,
     "pricePerSqm": 2168.67,
     "deposit": 143000,
-    "latitude": 48.2090468,
-    "longitude": 16.3346883,
+    "latitude": 48.2090582,
+    "longitude": 16.3346387,
     "geocodeSource": "official",
     "ownershipType": "Auf der bewertungsgegenständlichen Liegenschaft wurden um das Jahr 1872 ein dreigeschossiger Straßentrakt (Stiege 1) und um das Jahr 1898 ein viergeschossiger Hoftrakt (Stiege 2) errichtet. Sowohl die",
     "summary": "Auf der bewertungsgegenständlichen Liegenschaft wurden um das Jahr 1872 ein dreigeschossiger Straßentrakt (Stiege 1) und um das Jahr 1898 ein viergeschossiger Hoftrakt (Stiege 2) errichtet. Sowohl die",
@@ -11550,7 +11550,6 @@
     "shortReportUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/2f5fe28367c0c812c1258ed50036279b",
     "tenancyStatus": "vacant",
     "tenancyText": "",
-    "firstSeenAt": "2026-12-23T07:04:09.513Z",
     "nearestStation": {
       "name": "Thaliastraße",
       "lines": [
@@ -11560,8 +11559,50 @@
       "minutes": 8,
       "walk": true,
       "at": [
-        48.20905,
-        16.33469
+        48.20906,
+        16.33464
+      ]
+    },
+    "firstSeenAt": "2026-12-23T07:04:09.513Z"
+  },
+  {
+    "id": "wien-fdd7f96f24cb",
+    "caseNumber": "3 E 2179/24b",
+    "auctionDate": "2027-02-09",
+    "address": "2410 Hainburg Wienerstraße 17",
+    "district": "",
+    "title": "Gerichtliche Versteigerungen",
+    "category": "Mehrfamilienhaus",
+    "propertyType": "出租楼",
+    "estimatedValue": 211000,
+    "minimumBid": 105500,
+    "area": 538.8,
+    "pricePerSqm": 391.61,
+    "deposit": 21100,
+    "latitude": 48.2082,
+    "longitude": 16.3738,
+    "geocodeSource": "approximate",
+    "ownershipType": "Die ggst. Liegenschaft EZ 15 mit den GST 2 und .8 ist annähernd rechteckig ausgestaltet und verfügt gem. Grundbuch über eine Fläche von 971 m². \nDie Liegenschaft ist im hinteren Bereich (leicht) absch",
+    "summary": "Die ggst. Liegenschaft EZ 15 mit den GST 2 und .8 ist annähernd rechteckig ausgestaltet und verfügt gem. Grundbuch über eine Fläche von 971 m². \nDie Liegenschaft ist im hinteren Bereich (leicht) absch",
+    "riskTags": [],
+    "detailUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/alldoc/fdd7f96f24cbeebbc1258ed6002b8229!OpenDocument",
+    "pdfUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/ca709e65e55f16bec1258ed6002b823d/$file/GA2410Hainburgienerstra%C3%9Fe17.pdf",
+    "shortReportUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/4fef6f9993dbc06dc1258ed6002b822a",
+    "tenancyStatus": "vacant",
+    "tenancyText": "",
+    "firstSeenAt": "2026-12-24T07:18:49.940Z",
+    "nearestStation": {
+      "name": "Stephansplatz",
+      "lines": [
+        "U1",
+        "U3"
+      ],
+      "meters": 290,
+      "minutes": 4,
+      "walk": true,
+      "at": [
+        48.2082,
+        16.3738
       ]
     }
   }
