@@ -11057,8 +11057,8 @@
     "area": 0,
     "pricePerSqm": 0,
     "deposit": 89400,
-    "latitude": 48.236727,
-    "longitude": 16.4223574,
+    "latitude": 48.2351845,
+    "longitude": 16.4206229,
     "geocodeSource": "official",
     "ownershipType": "Im gegenständlichen Fall handelt es sich um eine quasi unbebaute Liegenschaft, welche von nahezu allen Seiten von mehrgeschossigen Gebäuden (Obelixturm, SEG Apartment Tower, etc.) umschlossen ist, was",
     "summary": "Im gegenständlichen Fall handelt es sich um eine quasi unbebaute Liegenschaft, welche von nahezu allen Seiten von mehrgeschossigen Gebäuden (Obelixturm, SEG Apartment Tower, etc.) umschlossen ist, was",
@@ -11069,16 +11069,16 @@
     "tenancyStatus": "unknown",
     "tenancyText": "nur für Werbewände",
     "nearestStation": {
-      "name": "Alte Donau",
+      "name": "Kaisermühlen - VIC",
       "lines": [
         "U1"
       ],
-      "meters": 390,
-      "minutes": 5,
+      "meters": 510,
+      "minutes": 7,
       "walk": true,
       "at": [
-        48.23673,
-        16.42236
+        48.23518,
+        16.42062
       ]
     },
     "firstSeenAt": "2026-12-14T15:33:15.734Z"
@@ -11590,7 +11590,6 @@
     "shortReportUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/4fef6f9993dbc06dc1258ed6002b822a",
     "tenancyStatus": "vacant",
     "tenancyText": "",
-    "firstSeenAt": "2026-12-24T07:18:49.940Z",
     "nearestStation": {
       "name": "Stephansplatz",
       "lines": [
@@ -11604,6 +11603,7 @@
         48.2082,
         16.3738
       ]
-    }
+    },
+    "firstSeenAt": "2026-12-24T07:18:49.940Z"
   }
 ]
