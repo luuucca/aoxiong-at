@@ -8691,8 +8691,8 @@
     "area": 221.52,
     "pricePerSqm": 609.43,
     "deposit": 13500,
-    "latitude": 48.2105549,
-    "longitude": 16.3306764,
+    "latitude": 48.2106756,
+    "longitude": 16.3307587,
     "geocodeSource": "official",
     "ownershipType": "Lager mit Rohdachboden",
     "summary": "实为 23/845 份额：地下 Lager 11.18㎡（现作婴儿车和单车间）、未改建阁楼 258.19㎡及 3 个储物间；221.52㎡ 是规划面积。改建许可已于 2024-10-11 失效，需重新报建并加电梯。屋架部分受损。残值法（售价 €6,000/㎡、造价 €3,700/㎡）估值 €135,000（约 €523/㎡ 阁楼）。2021 年购入价 €237,000，合同含开工和完工期限。土地册有 §27 WEG 诉讼注记。",
@@ -8712,12 +8712,12 @@
       "lines": [
         "U6"
       ],
-      "meters": 810,
+      "meters": 800,
       "minutes": 11,
       "walk": true,
       "at": [
-        48.21055,
-        16.33068
+        48.21068,
+        16.33076
       ]
     },
     "summarizedAt": "2026-11-07T12:22:18.222Z",
@@ -11631,7 +11631,6 @@
     "shortReportUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/f12272e3c10ab6e8c1258edc0053901c",
     "tenancyStatus": "unknown",
     "tenancyText": "Wohnrecht für die Gattin des Verpflichteten",
-    "firstSeenAt": "2026-12-30T07:50:45.699Z",
     "nearestStation": {
       "name": "Unter St. Veit",
       "lines": [
@@ -11644,7 +11643,8 @@
         48.19463,
         16.29201
       ]
-    }
+    },
+    "firstSeenAt": "2026-12-30T07:50:45.699Z"
   },
   {
     "id": "wien-a47a3b77705b",
@@ -11671,7 +11671,6 @@
     "shortReportUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/c199f58a25d6f6c5c1258edc0051b91b",
     "tenancyStatus": "vacant",
     "tenancyText": "keine",
-    "firstSeenAt": "2026-12-30T07:50:45.699Z",
     "nearestStation": {
       "name": "Kardinal-Nagl-Platz",
       "lines": [
@@ -11684,7 +11683,8 @@
         48.19574,
         16.39474
       ]
-    }
+    },
+    "firstSeenAt": "2026-12-30T07:50:45.699Z"
   },
   {
     "id": "wien-a320c8f149e2",
@@ -11711,7 +11711,6 @@
     "shortReportUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/774e7ae41b6b24ccc1258edc0044caf4",
     "tenancyStatus": "limited",
     "tenancyText": "",
-    "firstSeenAt": "2026-12-30T07:50:45.699Z",
     "nearestStation": {
       "name": "Südtiroler Platz-Hauptbahnhof",
       "lines": [
@@ -11724,7 +11723,8 @@
         48.1905,
         16.38859
       ]
-    }
+    },
+    "firstSeenAt": "2026-12-30T07:50:45.699Z"
   },
   {
     "id": "wien-fbec3c022a74",
@@ -11751,7 +11751,6 @@
     "shortReportUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/d580b14d22df61c8c1258edc0034f073",
     "tenancyStatus": "unknown",
     "tenancyText": "Eigenbenützung somit Bestandsfreiheit vorausgesetzt.",
-    "firstSeenAt": "2026-12-30T07:50:45.699Z",
     "nearestStation": {
       "name": "Alterlaa",
       "lines": [
@@ -11763,6 +11762,127 @@
       "at": [
         48.14288,
         16.2898
+      ]
+    },
+    "firstSeenAt": "2026-12-30T07:50:45.699Z"
+  },
+  {
+    "id": "wien-4ab598dc6a6c",
+    "caseNumber": "4 E 1/26g",
+    "auctionDate": "2027-02-10",
+    "address": "1130 Wien Jaunerstraße 20",
+    "district": "1130",
+    "title": "Gerichtliche Versteigerungen",
+    "category": "Einfamilienhaus",
+    "propertyType": "独栋住宅",
+    "estimatedValue": 1540000,
+    "minimumBid": 770000,
+    "area": 317.92,
+    "pricePerSqm": 4843.99,
+    "deposit": 154000,
+    "latitude": 48.162128,
+    "longitude": 16.2660125,
+    "geocodeSource": "official",
+    "ownershipType": "Die ggst. Eckliegenschaft EZ 2117, bestehend aus dem GST 1922, ist relativ eben gelegen, annähernd rechteckig ausgestaltet und verfügt lt. Grundbuch über eine Grundstücksfläche von 812 m². Auf der ggs",
+    "summary": "Die ggst. Eckliegenschaft EZ 2117, bestehend aus dem GST 1922, ist relativ eben gelegen, annähernd rechteckig ausgestaltet und verfügt lt. Grundbuch über eine Grundstücksfläche von 812 m². Auf der ggs",
+    "riskTags": [],
+    "detailUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/alldoc/4ab598dc6a6c8d7fc1258edd002d4199!OpenDocument",
+    "pdfUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/617172d6f8789d43c1258edd002d41ad/$file/GA%201130%20Wien%2C%20Jaunerstra%C3%9Fe%2020_final.pdf",
+    "shortReportUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/389ed3ccf9b2bdf1c1258edd002d419a",
+    "tenancyStatus": "rented",
+    "tenancyText": "",
+    "firstSeenAt": "2026-12-31T07:53:39.032Z",
+    "nearestStation": {
+      "name": "Unter St. Veit",
+      "lines": [
+        "U4"
+      ],
+      "meters": 4670,
+      "minutes": 62,
+      "walk": true,
+      "at": [
+        48.16213,
+        16.26601
+      ]
+    }
+  },
+  {
+    "id": "wien-cc3d9758afb3",
+    "caseNumber": "24 E 24/26i",
+    "auctionDate": "2027-02-17",
+    "address": "1140 Wien Linzer Straße 120, Ameisgasse 43",
+    "district": "1140",
+    "title": "Gerichtliche Versteigerungen",
+    "category": "Eigentumswohnung",
+    "propertyType": "公寓",
+    "estimatedValue": 167000,
+    "minimumBid": 83500,
+    "area": 57.18,
+    "pricePerSqm": 2920.6,
+    "deposit": 16700,
+    "latitude": 48.1940595,
+    "longitude": 16.299323,
+    "geocodeSource": "official",
+    "ownershipType": "Das Wohnhaus wurde zu Beginn des 20.Jahrhunderts errichtet, seit Errichtung erfolgten diverse Umbauten und Wohnungszusammenlegungen sowie WC- und Badeinbauten. Das Gebäude besteht aus einem Kellergesc",
+    "summary": "Das Wohnhaus wurde zu Beginn des 20.Jahrhunderts errichtet, seit Errichtung erfolgten diverse Umbauten und Wohnungszusammenlegungen sowie WC- und Badeinbauten. Das Gebäude besteht aus einem Kellergesc",
+    "riskTags": [],
+    "detailUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/alldoc/cc3d9758afb30173c1258edd0050a276!OpenDocument",
+    "pdfUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/989e8550ea23eb1dc1258edd0050a278/$file/GZ-26131-1140_Ameisgasse43_LinzerStra%C3%9Fe120-a_geschw%C3%A4rzt.pdf",
+    "shortReportUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/df6d7d23d2172133c1258edd0050a277",
+    "tenancyStatus": "rented",
+    "tenancyText": "",
+    "firstSeenAt": "2026-12-31T07:53:39.032Z",
+    "nearestStation": {
+      "name": "Braunschweiggasse",
+      "lines": [
+        "U4"
+      ],
+      "meters": 880,
+      "minutes": 12,
+      "walk": true,
+      "at": [
+        48.19406,
+        16.29932
+      ]
+    }
+  },
+  {
+    "id": "wien-589bf968c1e6",
+    "caseNumber": "10 E 56/25s",
+    "auctionDate": "2027-02-18",
+    "address": "1120 Wien Eichenstraße 7b_7e",
+    "district": "1120",
+    "title": "Gerichtliche Versteigerungen",
+    "category": "gewerbliche Liegenschaft",
+    "propertyType": "办公商业",
+    "estimatedValue": 610000,
+    "minimumBid": 305000,
+    "area": 0,
+    "pricePerSqm": 0,
+    "deposit": 61000,
+    "latitude": 48.1744188,
+    "longitude": 16.3313225,
+    "geocodeSource": "official",
+    "ownershipType": "Grundbuch 01305 Meidling\nEZ 1867 1/1 Anteile, BLNr 1\nEZ 1868 1/1 Anteile, BLNr 1\nEZ 1869 1/1 Anteile, BLNr 1\nEZ 1870 1/1 Anteile, BLNr 1\nLiegenschaftsadresse: Eichenstraße 7b + 7e, 1120 Wien\nEs handel",
+    "summary": "Grundbuch 01305 Meidling\nEZ 1867 1/1 Anteile, BLNr 1\nEZ 1868 1/1 Anteile, BLNr 1\nEZ 1869 1/1 Anteile, BLNr 1\nEZ 1870 1/1 Anteile, BLNr 1\nLiegenschaftsadresse: Eichenstraße 7b + 7e, 1120 Wien\nEs handel",
+    "riskTags": [],
+    "detailUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/alldoc/589bf968c1e6c9c3c1258edd00304820!OpenDocument",
+    "pdfUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/5ba9bde9385d8ac2c1258edd00304822/$file/GA-Eichenstra%C3%9Fe%207b_7e.pdf",
+    "shortReportUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/7df2beeecfdf25f5c1258edd00304821",
+    "tenancyStatus": "unknown",
+    "tenancyText": "",
+    "firstSeenAt": "2026-12-31T07:53:39.032Z",
+    "nearestStation": {
+      "name": "Bahnhof Meidling",
+      "lines": [
+        "U6"
+      ],
+      "meters": 190,
+      "minutes": 3,
+      "walk": true,
+      "at": [
+        48.17442,
+        16.33132
       ]
     }
   }
