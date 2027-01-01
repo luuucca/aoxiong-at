@@ -8691,8 +8691,8 @@
     "area": 221.52,
     "pricePerSqm": 609.43,
     "deposit": 13500,
-    "latitude": 48.2106756,
-    "longitude": 16.3307587,
+    "latitude": 48.2105549,
+    "longitude": 16.3306764,
     "geocodeSource": "official",
     "ownershipType": "Lager mit Rohdachboden",
     "summary": "实为 23/845 份额：地下 Lager 11.18㎡（现作婴儿车和单车间）、未改建阁楼 258.19㎡及 3 个储物间；221.52㎡ 是规划面积。改建许可已于 2024-10-11 失效，需重新报建并加电梯。屋架部分受损。残值法（售价 €6,000/㎡、造价 €3,700/㎡）估值 €135,000（约 €523/㎡ 阁楼）。2021 年购入价 €237,000，合同含开工和完工期限。土地册有 §27 WEG 诉讼注记。",
@@ -8712,12 +8712,12 @@
       "lines": [
         "U6"
       ],
-      "meters": 800,
+      "meters": 810,
       "minutes": 11,
       "walk": true,
       "at": [
-        48.21068,
-        16.33076
+        48.21055,
+        16.33068
       ]
     },
     "summarizedAt": "2026-11-07T12:22:18.222Z",
@@ -11791,7 +11791,6 @@
     "shortReportUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/389ed3ccf9b2bdf1c1258edd002d419a",
     "tenancyStatus": "rented",
     "tenancyText": "",
-    "firstSeenAt": "2026-12-31T07:53:39.032Z",
     "nearestStation": {
       "name": "Unter St. Veit",
       "lines": [
@@ -11804,7 +11803,8 @@
         48.16213,
         16.26601
       ]
-    }
+    },
+    "firstSeenAt": "2026-12-31T07:53:39.032Z"
   },
   {
     "id": "wien-cc3d9758afb3",
@@ -11831,7 +11831,6 @@
     "shortReportUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/df6d7d23d2172133c1258edd0050a277",
     "tenancyStatus": "rented",
     "tenancyText": "",
-    "firstSeenAt": "2026-12-31T07:53:39.032Z",
     "nearestStation": {
       "name": "Braunschweiggasse",
       "lines": [
@@ -11844,7 +11843,8 @@
         48.19406,
         16.29932
       ]
-    }
+    },
+    "firstSeenAt": "2026-12-31T07:53:39.032Z"
   },
   {
     "id": "wien-589bf968c1e6",
@@ -11871,7 +11871,6 @@
     "shortReportUrl": "https://edikte.justiz.gv.at/edikte/ex/exedi3.nsf/0/7df2beeecfdf25f5c1258edd00304821",
     "tenancyStatus": "unknown",
     "tenancyText": "",
-    "firstSeenAt": "2026-12-31T07:53:39.032Z",
     "nearestStation": {
       "name": "Bahnhof Meidling",
       "lines": [
@@ -11884,6 +11883,7 @@
         48.17442,
         16.33132
       ]
-    }
+    },
+    "firstSeenAt": "2026-12-31T07:53:39.032Z"
   }
 ]
